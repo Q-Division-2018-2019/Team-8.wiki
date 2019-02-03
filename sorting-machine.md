@@ -1,6 +1,6 @@
 # **1.Problem Definition**
 # **1.1 Need statement**
-Industries are looking for automatic colour sensing machine to segregate the things for the fast way of production.
+Industries are looking for automatic colour sensing machine to segregate the marbles for the fast rate of production.
 
 ## **Pertinent Information**
 
@@ -19,7 +19,7 @@ Benifits of colour sorting machine:-
 *Reduce labour*speed reliability*control*
 
 ### **1.Sources for information**
-1.![](https://youtu.be/H7HTQai7Wwg)
+1.https://youtu.be/H7HTQai7Wwg
 
 # **Existing solutions**
 

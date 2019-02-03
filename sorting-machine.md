@@ -16,7 +16,7 @@ machines are too costly due to the complexity in the fabrication process. A comm
 sorting is that of color sensing and identification.
 
 Benifits of colour sorting machine:-
-*Reduce labour*speed reliability*control*
+*Reduce labour *speed reliability *control
 
 ### **1.Sources for information**
 1.https://youtu.be/H7HTQai7Wwg

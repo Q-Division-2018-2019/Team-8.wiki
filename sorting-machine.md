@@ -16,7 +16,7 @@ machines are too costly due to the complexity in the fabrication process. A comm
 sorting is that of color sensing and identification.
 
 Benifits of colour sorting machine:-
-*Reduce labour *speed reliability *control
+*Reduce labour *speed reliability *control *Portable
 
 ### **1.Sources for information**
 1.https://youtu.be/H7HTQai7Wwg
@@ -55,6 +55,12 @@ It is a magical marble sorting machine, using a color sensor fom Adafruit, type 
 3.Marble size sorting machine
 
 ![](https://i.ytimg.com/vi/ya9zTstjOIU/maxresdefault.jpg)
+
+This system works on gravity-fed size sorter of marbles.
+
+4.![](http://bpabrinton.weebly.com/uploads/1/3/8/4/13846375/1352168880.jpg)
+
+    A bottle hopper directs the marbles into a slide. Two motorized arms then isolate one marble at a time over a light sensor. The rotating cup bins then rotate to the correct position, and the last arm lifts and frees the marble. A hopper composed of VEX components directs the marbles to a tunnel. Just before the tunnel, two "feeders" grab one marble at a time and put it over the light sensor. A ramp at the end of the tunnel then rotates to the correct stationary bin and the marble is released to roll down the slide and into its bin.
 
 
 

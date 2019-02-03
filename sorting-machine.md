@@ -40,25 +40,25 @@ The Color sorting machine using Arduino is a fascinating and renowned project fo
 
 # **Existing solutions**
 
-1.CCD Color Sorter Automatic Machine
+### **1.CCD Color Sorter Automatic Machine**
 
 ![](https://4.imimg.com/data4/FA/PS/MY-19237629/seeds-color-sorter-500x500.jpg)
 
 The whole optical system is very advanced and high quality,Applying the most advanced CCD components, greatly upgrade the machine’s sorting accuracy, make the sorting effect far more better than ever before. machine can work more stable, more longer time, and very simple to make maintenance. We use SMC separate ejector, and cylinder, guarantee our machine is more better.
 
-2.Marble Sorting Machine
-
+### **2.Marble Sorting Machine**
 ![](https://cdn.instructables.com/FSB/1OJV/IX0PVMKL/FSB1OJVIX0PVMKL.LARGE.jpg?auto=webp)
 
 It is a magical marble sorting machine, using a color sensor fom Adafruit, type TCS34725 and a Leonardo Arduino from Littlebits. The machine sorts four different colors and it also counts the number of marbles per color. All electronic parts are made with Littlebits.
 
-3.Marble size sorting machine
+### **3.Marble size sorting machine**
 
 ![](https://i.ytimg.com/vi/ya9zTstjOIU/maxresdefault.jpg)
 
-This system works on gravity-fed size sorter of marbles.
+This system works on gravity-fed size sorter of marbles. Marble slides over the rod and based on the size it occupies different section of colour marbles.
 
-4.![](http://bpabrinton.weebly.com/uploads/1/3/8/4/13846375/1352168880.jpg)
+### **4.Marble sorter**
+![](http://bpabrinton.weebly.com/uploads/1/3/8/4/13846375/1352168880.jpg)
 
     A bottle hopper directs the marbles into a slide. Two motorized arms then isolate one marble at a time over a light sensor. The rotating cup bins then rotate to the correct position, and the last arm lifts and frees the marble. A hopper composed of VEX components directs the marbles to a tunnel. Just before the tunnel, two "feeders" grab one marble at a time and put it over the light sensor. A ramp at the end of the tunnel then rotates to the correct stationary bin and the marble is released to roll down the slide and into its bin.
 

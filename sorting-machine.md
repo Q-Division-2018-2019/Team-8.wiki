@@ -34,6 +34,7 @@ The working of Advance Colour Sorting robot is to follow the black line and diff
 4.https://youtu.be/g3i51hdfLaw
 
 All we need for this Arduino project is one color sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solidworks 3D modeling software made the design of the color sorter.
+
 5.https://youtu.be/IjbG03OMPHM
 
 The Color sorting machine using Arduino is a fascinating and renowned project for techies, who would like to combine Electronics, Machine Building and Programming. The Color Sorting Machines is used for sorting mainly RGB colors. This Color sorting machine separates different colored objects and classifies them in to respective containers/cups. The Color Sorting machine is fully automated with the help of Arduino UNO. This Electronics Project made up of Arduino UNO along with Arduino UNO BOB, RGB Color Sensor, Two Servo Motors and some plastic funnels and tube parts. 
@@ -62,7 +63,9 @@ This system works on gravity-fed size sorter of marbles. Marble slides over the 
 
  A bottle hopper directs the marbles into a slide. Two motorized arms then isolate one marble at a time over a light sensor. The rotating cup bins then rotate to the correct position, and the last arm lifts and frees the marble. A hopper composed of VEX components directs the marbles to a tunnel. Just before the tunnel, two "feeders" grab one marble at a time and put it over the light sensor. A ramp at the end of the tunnel then rotates to the correct stationary bin and the marble is released to roll down the slide and into its bin.
 
-### **5.ZYSZ marble and griotte linear vibrating sorting machine **
+
+### 5. ZYSZ marble and griotte linear vibrating sorting machine
+
 
 ![](https://sc01.alicdn.com/kf/HTB111UXo4rI8KJjy0Fpq6z5hVXaz/200620513/HTB111UXo4rI8KJjy0Fpq6z5hVXaz.jpg)
 

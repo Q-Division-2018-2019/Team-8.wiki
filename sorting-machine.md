@@ -21,6 +21,15 @@ Benifits of colour sorting machine:-
 ### **1.Sources for information**
 1.https://youtu.be/H7HTQai7Wwg
 
+This machine sorts candy by color. It separates different colored Skittles and M&Ms pieces and puts them into individual cups.By making use of RGB colour sensor,IR distance sensor,continuous distance servo,RGB status LED,IC/component tubes,Arduino microcontroller.
+
+2.https://youtu.be/ya9zTstjOIU
+
+There's not much of a market for high tolerance marbles, so marble size inconsistency is an actual problem for some projects. But aside from using a gravity-fed size sorter to organize your collection, this project is also a simple way to demonstrate some probability distributions.
+
+3.
+
+
 # **Existing solutions**
 
 1.CCD Color Sorter Automatic Machine

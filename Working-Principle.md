@@ -10,3 +10,23 @@ IC component tubes : An integrated circuit is a set of electronic circuits on on
 Terminator Shield : IT is an electrical cable of one or more insulated conductors enclosed by a common conductive layer. The shield may be composed of braided strands of copper (or other metal, such as aluminium), a non-braided spiral winding of copper tape, or a layer of conducting polymer. Usually this shield is covered with a jacket. The shield acts as a Faraday cage to reduce electrical noise from affecting the signals, and to reduce electromagnetic radiation that may interfere with other devices. (For more, see electromagnetic interference). The shield minimizes capacitively coupled noise from other electrical sources.
 
  servomotor : IT is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
+
+|Sl.No|Components/parts used|Mechanisms/Working principal identified|
+|-----|---------------------|-------------------------|
+|1|Arduino mega|Arduino is a microcontroller based on ATmega328.it has 14 digital input/output pins.it even has a reset button , 6 analog inputs .|
+|2|IR sensor|an infrared sensor is an electronic device,that emits in order to sense some aspects of the surroundings.|
+|3|DC motor|it converts electrical machine which converts electrical energy into mechanical energy.|
+|4|channel relay|It is an electrically operated device.it has a control system and controlled system.It is frequently used in automatic control circuit.|
+|5|Toy servo SG90|It is tiny and lightweight with high output power.this servo can rotate approximately 180 degrees.|
+|6|Stepper motor|It is a brushless DC electric motor that divides a full rotation into a number of equal steps.it is even called as step motor or stepping motor.|
+
+|Sl.No|Component|price|
+|--|-------|-----|
+|1.|Arduino mega| 
+|2.|Stepper motor|
+|3.|IR sensor|
+|4.|Toy servo SG90|
+|5.|DC motor|
+
+
+

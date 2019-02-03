@@ -1,4 +1,10 @@
 
 DC Motor: A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field ,it experiences a mechanical force.
 
-Ardiuno : The ardiuno Uno board is a microcontroller based on the ATmeg328.It has 14 digital input/output pins in which 6 can be used as PMW outputs,a 16 MHz ceramic resonator,an ICSP header,a USB connection,6 analog inputs, a power jack, and a reset button.This contains all required support needed for a microcontroller.  
+Ardiuno : The ardiuno Uno board is a microcontroller based on the ATmeg328.It has 14 digital input/output pins in which 6 can be used as PMW outputs,a 16 MHz ceramic resonator,an ICSP header,a USB connection,6 analog inputs, a power jack, and a reset button.This contains all required support needed for a microcontroller.
+
+RGB sensor LED : The RGB color model is an additive color model in which red, green and blue light are added together in various ways to reproduce a broad array of colors. The name of the model comes from the initials of the three additive primary colors, red, green, and blue.The main purpose of the RGB color model is for the sensing, representation and display of images in electronic systems, such as televisions and computers.
+
+IC component tubes : An integrated circuit is a set of electronic circuits on one small flat piece (or "chip") of semiconductor material that is normally silicon. The integration of large numbers of tiny transistors into a small chip results in circuits that are orders of magnitude smaller, cheaper, and faster than those constructed of discrete electronic components. The IC's mass production capability, reliability and building-block approach to circuit design has ensured the rapid adoption of standardized ICs in place of designs using discrete transistors. ICs are now used in virtually all electronic equipment and have revolutionized the world of electronics. Computers, mobile phones, and other digital home appliances are now inextricable parts of the structure of modern societies, made possible by the small size and low cost of ICs.
+
+  

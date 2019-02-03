@@ -11,5 +11,6 @@ Terminator Shield : IT is an electrical cable of one or more insulated conductor
 
  servomotor : IT is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
 
-|Sl.No|Components/Parts used|
-|1----|Ardiuno--------------|
+|Sl.No|Components/Parts used|Mechanisms/working principal identified|
+|-----|---------------------|---------------------------------------|
+|1|Ardiuno|

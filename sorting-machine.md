@@ -79,6 +79,7 @@ In the Gravity-Powered Sorting Machine is to sort plastic beads (or marbles) of 
 2.wooden marble sorting machine
 
 https://youtu.be/HrIfZrDe788
+in 2009, Paul Grundbacher of Switzerland  built amazing marble machines. Crafted almost entirely from wood, each machine moves marbles about in a different and inventive way—“Qatro” shoots and catches marbles, “Stockwerke” advances them up a series of moving floors, “Chaos” does a bit a everything. 
 
  
 

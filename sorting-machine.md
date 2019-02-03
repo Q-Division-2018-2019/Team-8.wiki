@@ -27,8 +27,16 @@ This machine sorts candy by color. It separates different colored Skittles and M
 
 There's not much of a market for high tolerance marbles, so marble size inconsistency is an actual problem for some projects. But aside from using a gravity-fed size sorter to organize your collection, this project is also a simple way to demonstrate some probability distributions.
 
-3.
+3.https://youtu.be/niIXYzL-gr0
 
+The working of Advance Colour Sorting robot is to follow the black line and differentiate the colour on the basis of program burned. This Robot has been programmed for yellow & Blue colour only. It can also be programmed for different colour.
+
+4.https://youtu.be/g3i51hdfLaw
+
+All we need for this Arduino project is one color sensor (TCS3200) and two hobbyist servo motors, which makes this project quite simple but yet very fun to build it. In the first place, using the Solidworks 3D modeling software made the design of the color sorter.
+5.https://youtu.be/IjbG03OMPHM
+
+The Color sorting machine using Arduino is a fascinating and renowned project for techies, who would like to combine Electronics, Machine Building and Programming. The Color Sorting Machines is used for sorting mainly RGB colors. This Color sorting machine separates different colored objects and classifies them in to respective containers/cups. The Color Sorting machine is fully automated with the help of Arduino UNO. This Electronics Project made up of Arduino UNO along with Arduino UNO BOB, RGB Color Sensor, Two Servo Motors and some plastic funnels and tube parts. 
 
 # **Existing solutions**
 
@@ -44,5 +52,9 @@ The whole optical system is very advanced and high quality,Applying the most adv
 
 It is a magical marble sorting machine, using a color sensor fom Adafruit, type TCS34725 and a Leonardo Arduino from Littlebits. The machine sorts four different colors and it also counts the number of marbles per color. All electronic parts are made with Littlebits.
 
-3.TCS230 Color Sensor machine
+3.Marble size sorting machine
+
+![](https://i.ytimg.com/vi/ya9zTstjOIU/maxresdefault.jpg)
+
+
 

@@ -60,7 +60,10 @@ This system works on gravity-fed size sorter of marbles. Marble slides over the 
 ### **4.Marble sorter**
 ![](http://bpabrinton.weebly.com/uploads/1/3/8/4/13846375/1352168880.jpg)
 
-    A bottle hopper directs the marbles into a slide. Two motorized arms then isolate one marble at a time over a light sensor. The rotating cup bins then rotate to the correct position, and the last arm lifts and frees the marble. A hopper composed of VEX components directs the marbles to a tunnel. Just before the tunnel, two "feeders" grab one marble at a time and put it over the light sensor. A ramp at the end of the tunnel then rotates to the correct stationary bin and the marble is released to roll down the slide and into its bin.
+ A bottle hopper directs the marbles into a slide. Two motorized arms then isolate one marble at a time over a light sensor. The rotating cup bins then rotate to the correct position, and the last arm lifts and frees the marble. A hopper composed of VEX components directs the marbles to a tunnel. Just before the tunnel, two "feeders" grab one marble at a time and put it over the light sensor. A ramp at the end of the tunnel then rotates to the correct stationary bin and the marble is released to roll down the slide and into its bin.
 
+### **5.ZYSZ marble and griotte linear vibrating sorting machine **
+
+https://sc01.alicdn.com/kf/HTB111UXo4rI8KJjy0Fpq6z5hVXaz/200620513/HTB111UXo4rI8KJjy0Fpq6z5hVXaz.jpg
 
 

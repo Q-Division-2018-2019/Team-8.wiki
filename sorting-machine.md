@@ -1,6 +1,6 @@
 # **1.Problem Definition**
 # **1.1 Need statement**
-Industries are looking for automatic colour sensing machine to segregate the marbles for the fast rate of production. Atleast the machine should be able to sort and sense three different colour marbles.It should be light weight. 
+Industries are looking for automatic colour sensing machine to segregate the marbles for the fast rate of production. Atleast the machine should be able to sort and sense three different colour marbles.It should be light weight, and should be portable.
 
 ## **Pertinent Information**
 

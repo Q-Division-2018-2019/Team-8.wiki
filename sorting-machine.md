@@ -64,6 +64,6 @@ This system works on gravity-fed size sorter of marbles. Marble slides over the 
 
 ### **5.ZYSZ marble and griotte linear vibrating sorting machine **
 
-https://sc01.alicdn.com/kf/HTB111UXo4rI8KJjy0Fpq6z5hVXaz/200620513/HTB111UXo4rI8KJjy0Fpq6z5hVXaz.jpg
+![](https://sc01.alicdn.com/kf/HTB111UXo4rI8KJjy0Fpq6z5hVXaz/200620513/HTB111UXo4rI8KJjy0Fpq6z5hVXaz.jpg)
 
 

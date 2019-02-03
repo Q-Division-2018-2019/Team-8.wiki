@@ -66,4 +66,8 @@ This system works on gravity-fed size sorter of marbles. Marble slides over the 
 
 ![](https://sc01.alicdn.com/kf/HTB111UXo4rI8KJjy0Fpq6z5hVXaz/200620513/HTB111UXo4rI8KJjy0Fpq6z5hVXaz.jpg)
 
+This ZYSZ marble and griotte linear vibrating sorting machine  use excellent vibrant motor as power source, so that the materials can be thrown up on the sieve and forward to make a straight movement. It can be equipped with single or multi-screen to achieve the grading, removing impurity, removing dust, testing, washing selecting, dehydration etc.
+
+ 
+
 

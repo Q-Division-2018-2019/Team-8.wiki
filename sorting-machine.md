@@ -18,7 +18,7 @@ sorting is that of color sensing and identification.
 Benifits of colour sorting machine:-
 *Reduce labour *speed reliability *control *Portable
 
-### **1.Sources for information**
+## **Sources for Information**
 1.https://youtu.be/H7HTQai7Wwg
 
 This machine sorts candy by color. It separates different colored Skittles and M&Ms pieces and puts them into individual cups.By making use of RGB colour sensor,IR distance sensor,continuous distance servo,RGB status LED,IC/component tubes,Arduino microcontroller.
@@ -38,7 +38,7 @@ All we need for this Arduino project is one color sensor (TCS3200) and two hobby
 
 The Color sorting machine using Arduino is a fascinating and renowned project for techies, who would like to combine Electronics, Machine Building and Programming. The Color Sorting Machines is used for sorting mainly RGB colors. This Color sorting machine separates different colored objects and classifies them in to respective containers/cups. The Color Sorting machine is fully automated with the help of Arduino UNO. This Electronics Project made up of Arduino UNO along with Arduino UNO BOB, RGB Color Sensor, Two Servo Motors and some plastic funnels and tube parts. 
 
-# **Existing solutions**
+## **2.Existing solutions**
 
 ### **1.CCD Color Sorter Automatic Machine**
 
@@ -67,6 +67,18 @@ This system works on gravity-fed size sorter of marbles. Marble slides over the 
 ![](https://sc01.alicdn.com/kf/HTB111UXo4rI8KJjy0Fpq6z5hVXaz/200620513/HTB111UXo4rI8KJjy0Fpq6z5hVXaz.jpg)
 
 This ZYSZ marble and griotte linear vibrating sorting machine  use excellent vibrant motor as power source, so that the materials can be thrown up on the sieve and forward to make a straight movement. It can be equipped with single or multi-screen to achieve the grading, removing impurity, removing dust, testing, washing selecting, dehydration etc.
+
+## **3.DIY**
+
+1.Marble sorting machine
+
+![](https://d1ca4yhhe0xc0x.cloudfront.net/blog/graphics/2017-activity-marble-sorting-machine.png)
+
+In the Gravity-Powered Sorting Machine is to sort plastic beads (or marbles) of different sizes into separate cups. The machine will use size as the limiting property, based on the size marbles are segregated.
+
+2.wooden marble sorting machine
+
+https://youtu.be/HrIfZrDe788
 
  
 

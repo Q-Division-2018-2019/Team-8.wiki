@@ -87,7 +87,7 @@ This ZYSZ marble and griotte linear vibrating sorting machine  use excellent vib
 
 ### **7.A 3D-printed candy sorting machine**
 
-https://vg5b2ejdwb-flywheel.netdna-ssl.com/wp-content/uploads/2017/02/candy-sorting-machine-CAD-william-pennings-769x1024.jpg
+![](https://vg5b2ejdwb-flywheel.netdna-ssl.com/wp-content/uploads/2017/02/candy-sorting-machine-CAD-william-pennings-769x1024.jpg)
 
 ## **3.DIY**
 

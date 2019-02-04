@@ -64,19 +64,20 @@ Design a machine which can detect different colors automatically. The device mus
 
 ## Identify Constraints
 1. Cost of product should be less than Rs.7000.
-1.  The weight of the product should be 4 kg to 5 kg.
-1.  It should sort atleast three different colors.
+1. The weight of the product should be 4 kg to 5 kg.
+1. It should sort atleast three different colors.
+1. The dimension of the machine should be under 30cms x 30cm x 45cm. 
 ***
 
 ### Problem definition version 1.2
-Design a machine which can detect different colors automatically. The device must be compact and portable. It should be portable. It should be fast enough. The machine should be less than Rs.7000. The bot should weigh between 4 kg to 5 kg. It must be able to sort 3 different colors. 
+Design a machine which can detect different colors automatically. The device must be compact and portable. It should be portable. It should be fast enough. The machine should be less than Rs.7000. The bot should weigh between 4 kg to 5 kg. It must be able to sort 3 different colors. The dimension of the machine should be under 30cm x 30cm x 45cm
 ***
 
 ## 1.4 Establish functions
 1. The prototype must detect 3 different colors.
 1. It should be able to notify after the sorting is completed.
-1. It should be able to sort multiple items at a time.
+1. It should be able to sort multiple marbles at a time.
 ***
 
 ### Problem defination version 1.3
-Design a machine which sorts different types of colors.The machine must be automatic.It should be compact and portable.It should be portable and should be fast enough.The bot should weigh between 4kg to 5kg .The machine should cost less than Rs.7000 and it should be able to sort 3 different colors.The machine should notify after the sorting is completed.It should be able to sort multiple items at a time and must atleast sort 3 different colors. 
+Design a machine which sorts different types of colors.The machine must be automatic.It should be compact and portable.It should be portable and should be fast enough.The bot should weigh between 4kg to 5kg .The machine should cost less than Rs.7000 and it should be able to sort 3 different colors.The machine should notify after the sorting is completed.It should be able to sort multiple marbles at a time and must atleast sort 3 different colors. 

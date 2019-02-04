@@ -1,6 +1,6 @@
 # **1.Problem Definition**
 # **1.1 Need statement**
-Industries are looking for automatic colour sensing machine to segregate the marbles for the fast rate of production. Atleast the machine should be able to sort and sense three different colour marbles.It should be light weight, and should be portable.
+Industries are looking for automatic colour sensing machine to segregate the gems for the fast rate of production. Atleast the machine should be able to sort and sense three different colour gems.It should be light weight, and should be portable.
 
 ## **Pertinent Information**
 
@@ -25,7 +25,7 @@ This machine sorts candy by color. It separates different colored Skittles and M
 
 2.https://youtu.be/ya9zTstjOIU
 
-There's not much of a market for high tolerance marbles, so marble size inconsistency is an actual problem for some projects. But aside from using a gravity-fed size sorter to organize your collection, this project is also a simple way to demonstrate some probability distributions.
+There's not much of a market for high tolerance marbles, so gem size inconsistency is an actual problem for some projects. But aside from using a gravity-fed size sorter to organize your collection, this project is also a simple way to demonstrate some probability distributions.
 
 3.https://youtu.be/niIXYzL-gr0
 

@@ -5,7 +5,7 @@
 ## NEED STATEMENT : SORTING BOT
 |QUESTIONS|ANSWERS|
 |-|-|
-|1.How will the sorting bot be used?|To sort colors of different materials.|
+|1.How will the sorting bot be used?|To sort colors of different marbles.|
 |2.How much can it cost?|Rs.5000-Rs.7000|
 |3.Should it notify after detection?|Yes,it should notify after detection.|
 |4.How should it notify after detection?|It should notify with a beep sound.|
@@ -13,8 +13,8 @@
 |6.What should be the size of the bot?|It should be compact.|
 |7.What should be the weight of the bot?|Around 5 kg.|
 |8.Should it be portable?|Yes.|
-|9.What should be the materials used?|Plastic,cardboard or aluminium.|
-|10.How much colours should it be able to sort?|It should be able to sort 3 to 5 colors.|
+|9.What type of materials do you expect the machine to be made of?|Plastic,cardboard or aluminium.|
+|10.How many colors should it be able to sort?|It should be able to sort 3 to 5 colors.|
 |11.How many marbles should it sort in a minute?|It should be able to sort atleast 5 marbles per minute.|
 |12.What is the approximate size of the marble?|The size of marble would be less than 1cm.|
 |13.What is the approximate weight of the marble?|The weight of the marble will be less than 20cm.|

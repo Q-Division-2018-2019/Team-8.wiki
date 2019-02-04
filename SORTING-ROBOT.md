@@ -19,9 +19,10 @@
 |12.What should be the size of the marbles?|The size of marble would be less than 1cm.|
 |13.What should be the weight of the marble?||
 |14.Should it display the count of marbles after sorting?|Yes it should display the count of marbles after sorting.|
-|15.What is the expected accuracy?|Accuracy should be above 90%|
-|16.How do you want marbles to be stored after sorting?|It should store marbles in a container|
-|17.Should it sort one type or multiple types of marbles?|It should sort only one type of marbles|
+|15.What is the expected accuracy?|Accuracy should be above 90%.|
+|16.How do you want marbles to be stored after sorting?|It should store marbles in a container.|
+|17.Should it sort one type or multiple types of marbles?|It should sort only one type of marbles.|
+|18.What should be the carrying capacity of the machine?|It should have a carrying capacity of about 50 marbles.| 
 ***
 
 ## Information Obtained through the survey and customer interaction
@@ -38,27 +39,27 @@
 |1.|Compact|
 |2.|Automatic|
 |3.|Speed|
-|4.|Reduce manual work|
+|4.|Portable|
 ***
 
 ## 1.2 Prioritize the indentified design objectives
-|Objectives|Compact|Automatic|Speed|Reduce manual work|total| 
+|Objectives|Compact|Automatic|Speed|Portable|total| 
 |----------|-------|---------|-----|----|-----|
 |Compact|****|0|1|0|1|
 |Automatic|1|****|1|1|3|
 |Speed|0|0|****|0|0|
-|Reduce manual work|1|0|1|****|2|
+|Portable|1|0|1|****|2|
 ***
 
 ### Rank of objectives
  1.  Automatic
- 1.  Reduce manual work
+ 1.  Portable
  1.  Compact
  1.  Speed
 ***
 
 ### Problem definition Version 1.1
-Design a machine which can detect different colors automatically. The device must be compact and portable. It should be able to reduce manual work. It should be fast enough.
+Design a machine which can detect different colors automatically. The device must be compact and portable. It should be portable. It should be fast enough.
 ***
 
 ## Identify Constraints
@@ -68,7 +69,7 @@ Design a machine which can detect different colors automatically. The device mus
 ***
 
 ### Problem definition version 1.2
-Design a machine which can detect different colors automatically. The device must be compact and portable. It should be able to reduce manual work. It should be fast enough. The machine should be less than Rs.7000. The bot should weigh between 4 kg to 5 kg. It must be able to sort 3 different colors. 
+Design a machine which can detect different colors automatically. The device must be compact and portable. It should be portable. It should be fast enough. The machine should be less than Rs.7000. The bot should weigh between 4 kg to 5 kg. It must be able to sort 3 different colors. 
 ***
 
 ## 1.4 Establish functions
@@ -78,4 +79,4 @@ Design a machine which can detect different colors automatically. The device mus
 ***
 
 ### Problem defination version 1.3
-Design a machine which sorts different types of colors.The machine must be automatic.It should be compact and portable.It should be able to reduce manual work and should be fast enough.The bot should weigh between 4kg to 5kg .The machine should cost less than Rs.7000 and it should be able to sort 3 different colors.The machine should notify after the sorting is completed.It should be able to sort multiple items at a time and must atleast sort 3 different colors. 
+Design a machine which sorts different types of colors.The machine must be automatic.It should be compact and portable.It should be portable and should be fast enough.The bot should weigh between 4kg to 5kg .The machine should cost less than Rs.7000 and it should be able to sort 3 different colors.The machine should notify after the sorting is completed.It should be able to sort multiple items at a time and must atleast sort 3 different colors. 

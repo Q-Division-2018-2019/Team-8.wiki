@@ -31,11 +31,11 @@
 |1.|Compact|
 |2.|Automatic|
 |3.|Speed|
-|4.|Cost|
+|4.|reduce manual work|
 ***
 
 ## 1.2 Prioritize the indentified design objectives
-|Objectives|Compact|Automatic|Speed|Cost|total| 
+|Objectives|Compact|Automatic|Speed|reduce manual work|total| 
 |----------|-------|---------|-----|----|-----|
 |Compact|****|0|1|0|1|
 |Automatic|1|****|1|1|3|

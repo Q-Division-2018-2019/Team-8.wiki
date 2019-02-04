@@ -1,5 +1,8 @@
+
 # PROBLEM DEFINITION 
 ## NEED STATEMENT : SORTING BOT
+***
+
 |QUESTIONS|ANSWERS|
 |-|-|
 |1.How will the sorting bot be used?|To sort colors of different materials.|
@@ -12,12 +15,16 @@
 |8.Should it be portable?|Yes.|
 |9.What should be the materials used?|Plastic,cardboard or aluminium.|
 |10.How much colours should it be able to sort?|It should be able to sort 3 to 5 colors.|
+***
+
 ## Information Obtained through the survey and customer interaction
 |Observation and from Lit.survey|Requirements|
 |-|-|
 |As the bot should be able to reduce human efforts in sorting|It should be portable and compact|
 |As the machine should easily detect colors and sort|It should have good quality sensors and motors|
 |Based on the competing market|It should cost around Rs.5000-Rs.7000|
+***
+
 ##  1.1 Clients objectives
 |Sr.no.|Objectives|
 |-|-|
@@ -25,6 +32,8 @@
 |2.|Automatic|
 |3.|Speed|
 |4.|Cost|
+***
+
 ## 1.2 Prioritize the indentified design objectives
 |Objectives|Compact|Automatic|Speed|Cost|total| 
 |----------|-------|---------|-----|----|-----|
@@ -32,22 +41,34 @@
 |Automatic|1|****|1|1|3|
 |Speed|0|0|****|0|0|
 |Cost|1|0|1|****|2|
+***
+
 ### Rank of objectives
  1.  Automatic
  1.  Cost
  1.  Compact
  1.  Speed
+***
+
 ### Problem definition Version 1.1
 Design a machine which can detect different colors automatically. The device must be compact and portable. It should be available in reasonable price. It should be fast enough.
+***
+
 ## Identify Constraints
 1. Cost of product should be less than Rs.7000.
 1.  The weight of the product should be 4 kg to 5 kg.
 1.  It should sort atleast three different colors.
+***
+
 ### Problem definition version 1.2
 Design a machine which can detect different colors automatically. The device must be compact and portable. It should be available in reasonable price. It should be fast enough. The machine should be less than Rs.7000. The bot should weigh between 4 kg to 5 kg. It must be able to sort 3 different colors. 
+***
+
 ## 1.4 Establish functions
 1. The prototype must detect 3 different colors.
 1. It should be able to notify after the sorting is completed.
 1. It should be able to sort multiple items at a time.
+***
+
 ### Problem defination version 1.3
 Design a machine which sorts different types of colors.The machine must be automatic.It should be compact and portable.It should be available in reasonable price and should be fast enough.The bot should weigh between 4kg to 5kg .The machine should cost less than Rs.7000 and it should be able to sort 3 different colors.The machine should notify after the sorting is completed.It should be able to sort multiple items at a time and must atleast sort 3 different colors. 

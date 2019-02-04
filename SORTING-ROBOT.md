@@ -19,10 +19,10 @@
 |12.What is the approximate size of the marble?|The size of each marble should be less than 1cm.|
 |13.What is the approximate weight of the marble?|The weight of each marble will be less than 20gm.|
 |14.Should it display the count of marbles after sorting?|Yes it should display the count of marbles after sorting.|
-|15.What is the expected accuracy?|Accuracy should be above 90%.|
-|16.How do you want marbles to be stored after sorting?|It should store marbles in a container.|
-|17.Should it sort one type or multiple types of marbles?|It should sort only one type of marbles.|
-|18.What should be the carrying capacity of the machine?|It should have a carrying capacity of about 30 marbles.| 
+|15.How do you want marbles to be stored after sorting?|It should store marbles in a container.|
+|16.Should it sort one type or multiple types of marbles?|It should sort only one type of marbles.|
+|17.What should be the carrying capacity of the machine?|It should have a carrying capacity of about 30 marbles.|
+|18.whether it should display marble count of each colour?|yes| 
 ***
 
 ## Information Obtained through the survey and customer interaction
@@ -70,7 +70,7 @@ Design a machine which can detect different colors automatically within a short 
 ***
 
 ### Problem definition version 1.2
-Design a machine which can detect different colors automatically. The device must be compact and portable. It should be portable. It should be fast enough. The machine should be less than Rs.7000. The bot should weigh between 4 kg to 5 kg. It must be able to sort 3 different colors. The dimension of the machine should be under 30cm x 30cm x 45cm
+Design a machine which can detect different colors automatically in short period of time. The device must be compact and portable. It should be portable. It should be fast enough. The machine should be less than Rs.7000. The bot should weigh between 4 kg to 5 kg. It must be able to sort 3 different colors. The dimension of the machine should be under 30cm x 30cm x 45cm
 ***
 
 ## 1.4 Establish functions

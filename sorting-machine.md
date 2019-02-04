@@ -47,6 +47,8 @@ The Color sorting machine using Arduino is a fascinating and renowned project fo
 
 9.https://youtu.be/wL0VvoQ6kww
 
+10.https://youtu.be/T1bpafUsP7Y
+
 ## **2.Existing solutions**
 
 ### **1.CCD Color Sorter Automatic Machine**
@@ -78,6 +80,14 @@ This system works on gravity-fed size sorter of marbles. Marble slides over the 
 ![](https://sc01.alicdn.com/kf/HTB111UXo4rI8KJjy0Fpq6z5hVXaz/200620513/HTB111UXo4rI8KJjy0Fpq6z5hVXaz.jpg)
 
 This ZYSZ marble and griotte linear vibrating sorting machine  use excellent vibrant motor as power source, so that the materials can be thrown up on the sieve and forward to make a straight movement. It can be equipped with single or multi-screen to achieve the grading, removing impurity, removing dust, testing, washing selecting, dehydration etc.
+
+### **6.High speed M&M sorting machine**
+
+![](https://static.reviewmylife.co.uk/2014/1221/mandm-sorting-machine-front-12.jpg)
+
+### **7.A 3D-printed candy sorting machine**
+
+https://vg5b2ejdwb-flywheel.netdna-ssl.com/wp-content/uploads/2017/02/candy-sorting-machine-CAD-william-pennings-769x1024.jpg
 
 ## **3.DIY**
 

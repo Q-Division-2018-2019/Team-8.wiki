@@ -57,10 +57,10 @@ The Color sorting machine using Arduino is a fascinating and renowned project fo
 
 The whole optical system is very advanced and high quality,Applying the most advanced CCD components, greatly upgrade the machine’s sorting accuracy, make the sorting effect far more better than ever before. machine can work more stable, more longer time, and very simple to make maintenance. We use SMC separate ejector, and cylinder, guarantee our machine is more better.
 
-### **2.Marble Sorting Machine**
-![](https://cdn.instructables.com/FSB/1OJV/IX0PVMKL/FSB1OJVIX0PVMKL.LARGE.jpg?auto=webp)
+### **2.A 3D-printed candy sorting machine**
 
-It is a magical marble sorting machine, using a color sensor fom Adafruit, type TCS34725 and a Leonardo Arduino from Littlebits. The machine sorts four different colors and it also counts the number of marbles per color. All electronic parts are made with Littlebits.
+![](https://vg5b2ejdwb-flywheel.netdna-ssl.com/wp-content/uploads/2017/02/candy-sorting-machine-CAD-william-pennings-769x1024.jpg)
+
 
 ### **3.Marble size sorting machine**
 
@@ -85,11 +85,7 @@ This ZYSZ marble and griotte linear vibrating sorting machine  use excellent vib
 
 ![](https://static.reviewmylife.co.uk/2014/1221/mandm-sorting-machine-front-12.jpg)
 
-### **7.A 3D-printed candy sorting machine**
-
-![](https://vg5b2ejdwb-flywheel.netdna-ssl.com/wp-content/uploads/2017/02/candy-sorting-machine-CAD-william-pennings-769x1024.jpg)
-
-### **8.skittles sorting machine**
+### **7.skittles sorting machine**
 
 ![](https://tse3.mm.bing.net/th?id=OIP.cXZ1xc0tihtPkQeIOq1fQgHaJ4&pid=15.1&P=0&w=300&h=300)
 
@@ -105,6 +101,11 @@ In the Gravity-Powered Sorting Machine is to sort plastic beads (or marbles) of 
 
 https://youtu.be/HrIfZrDe788
 in 2009, Paul Grundbacher of Switzerland  built amazing marble machines. Crafted almost entirely from wood, each machine moves marbles about in a different and inventive way—“Qatro” shoots and catches marbles, “Stockwerke” advances them up a series of moving floors, “Chaos” does a bit a everything.
+
+### **3.Marble Sorting Machine**
+![](https://cdn.instructables.com/FSB/1OJV/IX0PVMKL/FSB1OJVIX0PVMKL.LARGE.jpg?auto=webp)
+
+It is a magical marble sorting machine, using a color sensor fom Adafruit, type TCS34725 and a Leonardo Arduino from Littlebits. The machine sorts four different colors and it also counts the number of marbles per color. All electronic parts are made with Littlebits.
 
 # **Components,subcomponents require for design** 
 

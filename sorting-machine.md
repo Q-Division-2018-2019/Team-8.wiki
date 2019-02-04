@@ -82,7 +82,10 @@ In the Gravity-Powered Sorting Machine is to sort plastic beads (or marbles) of 
 2.wooden marble sorting machine
 
 https://youtu.be/HrIfZrDe788
-in 2009, Paul Grundbacher of Switzerland  built amazing marble machines. Crafted almost entirely from wood, each machine moves marbles about in a different and inventive way—“Qatro” shoots and catches marbles, “Stockwerke” advances them up a series of moving floors, “Chaos” does a bit a everything. 
+in 2009, Paul Grundbacher of Switzerland  built amazing marble machines. Crafted almost entirely from wood, each machine moves marbles about in a different and inventive way—“Qatro” shoots and catches marbles, “Stockwerke” advances them up a series of moving floors, “Chaos” does a bit a everything.
+
+Components,subcomponents requires for design :
+ DC motor,Ardiuno,RGB sensor LED,IC component tubes,Termination shield,servomotor 
 
 # **WORKING PRINCIPLE**
 DC Motor: A DC motor is a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field ,it experiences a mechanical force.

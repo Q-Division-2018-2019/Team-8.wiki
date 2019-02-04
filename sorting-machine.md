@@ -89,6 +89,10 @@ This ZYSZ marble and griotte linear vibrating sorting machine  use excellent vib
 
 ![](https://vg5b2ejdwb-flywheel.netdna-ssl.com/wp-content/uploads/2017/02/candy-sorting-machine-CAD-william-pennings-769x1024.jpg)
 
+### **8.skittles sorting machine**
+
+![](https://tse3.mm.bing.net/th?id=OIP.cXZ1xc0tihtPkQeIOq1fQgHaJ4&pid=15.1&P=0&w=300&h=300)
+
 ## **3.DIY**
 
 1.Marble sorting machine

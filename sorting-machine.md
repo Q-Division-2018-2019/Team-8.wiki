@@ -108,11 +108,11 @@ Terminator Shield : IT is an electrical cable of one or more insulated conductor
 
 |Sl.No|Component|price|
 |--|-------|-----|
-|1.|Arduino mega| 
-|2.|Stepper motor|
-|3.|IR sensor|
-|4.|Toy servo SG90|
-|5.|DC motor|
+|1.|Arduino mega| Rs.910|
+|2.|Stepper motor|Rs.690|
+|3.|IR sensor|Rs.60|
+|4.|Toy servo SG90|Rs.150|
+|5.|DC motor|Rs.170|
 
  
 

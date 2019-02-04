@@ -1,4 +1,4 @@
-
+# **WORKING PRINCIPLE**
 DC Motor: A DC motor is a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field ,it experiences a mechanical force.
 
 Ardiuno : The ardiuno Uno board is a microcontroller based on the ATmeg328.It has 14 digital input/output pins in which 6 can be used as PMW outputs,a 16 MHz ceramic resonator,an ICSP header,a USB connection,6 analog inputs, a power jack, and a reset button.This contains all required support needed for a microcontroller.

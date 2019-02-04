@@ -16,7 +16,7 @@
 |9.What type of materials do you expect the machine to be made of?|Plastic,cardboard or aluminium.|
 |10.How many colors should it be able to sort?|It should be able to sort 3 to 5 colors.|
 |11.How many marbles should it sort in a minute?|It should be able to sort atleast 5 marbles per minute.|
-|12.What is the approximate size of the marble?|The size of each marble should be less than 1cm.|
+|12.What is the approximate size of the marble?|The size of each marble should be less than 1cm radius.|
 |13.What is the approximate weight of the marble?|The weight of each marble will be less than 20gm.|
 |14.Should it display the count of marbles after sorting?|Yes it should display the count of marbles after sorting.|
 |15.How do you want marbles to be stored after sorting?|It should store marbles in a container.|

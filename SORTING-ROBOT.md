@@ -16,8 +16,8 @@
 |9.What type of materials do you expect the machine to be made of?|Plastic,cardboard or aluminium.|
 |10.How many colors should it be able to sort?|It should be able to sort 3 to 5 colors.|
 |11.How many marbles should it sort in a minute?|It should be able to sort atleast 5 marbles per minute.|
-|12.What is the approximate size of the marble?|The size of marble would be less than 1cm.|
-|13.What is the approximate weight of the marble?|The weight of the marble will be less than 20cm.|
+|12.What is the approximate size of the marble?|The size of each marble should be less than 1cm.|
+|13.What is the approximate weight of the marble?|The weight of each marble will be less than 20gm.|
 |14.Should it display the count of marbles after sorting?|Yes it should display the count of marbles after sorting.|
 |15.What is the expected accuracy?|Accuracy should be above 90%.|
 |16.How do you want marbles to be stored after sorting?|It should store marbles in a container.|
@@ -59,7 +59,7 @@
 ***
 
 ### Problem definition Version 1.1
-Design a machine which can detect different colors automatically. The device must be compact and portable. It should be portable. It should be fast enough.
+Design a machine which can detect different colors automatically within a short period of time. The device must be compact and portable. It should be portable. It should be fast enough.
 ***
 
 ## Identify Constraints

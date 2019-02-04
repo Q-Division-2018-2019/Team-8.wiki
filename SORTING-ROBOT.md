@@ -20,7 +20,8 @@
 |13.What should be the weight of the marble?||
 |14.Should it display the count of marbles after sorting?|Yes it should display the count of marbles after sorting.|
 |15.What is the expected accuracy?|Accuracy should be above 90%|
-
+|16.How do you want marbles to be stored after sorting?|It should store marbles in a container|
+|17.Should it sort one type or multiple types of marbles?|It should sort only one type of marbles|
 ***
 
 ## Information Obtained through the survey and customer interaction

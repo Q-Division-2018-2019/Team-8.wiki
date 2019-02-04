@@ -40,18 +40,18 @@
 |Compact|****|0|1|0|1|
 |Automatic|1|****|1|1|3|
 |Speed|0|0|****|0|0|
-|Cost|1|0|1|****|2|
+|Reduce manual work|1|0|1|****|2|
 ***
 
 ### Rank of objectives
  1.  Automatic
- 1.  Cost
+ 1.  Reduce manual work
  1.  Compact
  1.  Speed
 ***
 
 ### Problem definition Version 1.1
-Design a machine which can detect different colors automatically. The device must be compact and portable. It should be available in reasonable price. It should be fast enough.
+Design a machine which can detect different colors automatically. The device must be compact and portable. It should be able to reduce manual work. It should be fast enough.
 ***
 
 ## Identify Constraints
@@ -61,7 +61,7 @@ Design a machine which can detect different colors automatically. The device mus
 ***
 
 ### Problem definition version 1.2
-Design a machine which can detect different colors automatically. The device must be compact and portable. It should be available in reasonable price. It should be fast enough. The machine should be less than Rs.7000. The bot should weigh between 4 kg to 5 kg. It must be able to sort 3 different colors. 
+Design a machine which can detect different colors automatically. The device must be compact and portable. It should be able to reduce manual work. It should be fast enough. The machine should be less than Rs.7000. The bot should weigh between 4 kg to 5 kg. It must be able to sort 3 different colors. 
 ***
 
 ## 1.4 Establish functions
@@ -71,4 +71,4 @@ Design a machine which can detect different colors automatically. The device mus
 ***
 
 ### Problem defination version 1.3
-Design a machine which sorts different types of colors.The machine must be automatic.It should be compact and portable.It should be available in reasonable price and should be fast enough.The bot should weigh between 4kg to 5kg .The machine should cost less than Rs.7000 and it should be able to sort 3 different colors.The machine should notify after the sorting is completed.It should be able to sort multiple items at a time and must atleast sort 3 different colors. 
+Design a machine which sorts different types of colors.The machine must be automatic.It should be compact and portable.It should be able to reduce manual work and should be fast enough.The bot should weigh between 4kg to 5kg .The machine should cost less than Rs.7000 and it should be able to sort 3 different colors.The machine should notify after the sorting is completed.It should be able to sort multiple items at a time and must atleast sort 3 different colors. 

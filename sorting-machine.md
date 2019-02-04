@@ -43,6 +43,10 @@ The Color sorting machine using Arduino is a fascinating and renowned project fo
 
 7.https://youtu.be/Q6NQqGH1LBY
 
+8.https://youtu.be/ceGlMV4sHnk
+
+9.https://youtu.be/wL0VvoQ6kww
+
 ## **2.Existing solutions**
 
 ### **1.CCD Color Sorter Automatic Machine**

@@ -84,7 +84,8 @@ In the Gravity-Powered Sorting Machine is to sort plastic beads (or marbles) of 
 https://youtu.be/HrIfZrDe788
 in 2009, Paul Grundbacher of Switzerland  built amazing marble machines. Crafted almost entirely from wood, each machine moves marbles about in a different and inventive way—“Qatro” shoots and catches marbles, “Stockwerke” advances them up a series of moving floors, “Chaos” does a bit a everything.
 
-# **Components,subcomponents require for design :
+# **Components,subcomponents require for design** :
+
  DC motor,Ardiuno,RGB sensor LED,IC component tubes,Termination shield,servomotor 
 
 # **WORKING PRINCIPLE**

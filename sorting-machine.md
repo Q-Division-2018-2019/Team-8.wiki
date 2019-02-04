@@ -39,6 +39,10 @@ All we need for this Arduino project is one color sensor (TCS3200) and two hobby
 
 The Color sorting machine using Arduino is a fascinating and renowned project for techies, who would like to combine Electronics, Machine Building and Programming. The Color Sorting Machines is used for sorting mainly RGB colors. This Color sorting machine separates different colored objects and classifies them in to respective containers/cups. The Color Sorting machine is fully automated with the help of Arduino UNO. This Electronics Project made up of Arduino UNO along with Arduino UNO BOB, RGB Color Sensor, Two Servo Motors and some plastic funnels and tube parts. 
 
+6.https://youtu.be/KEzd0vXOQpc
+
+7.https://www.youtube.com/watch?v=Q6NQqGH1BY&feature=youtu.be
+
 ## **2.Existing solutions**
 
 ### **1.CCD Color Sorter Automatic Machine**

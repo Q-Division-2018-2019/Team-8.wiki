@@ -7,7 +7,7 @@
 |3.Should it notify after detection?|Yes,it should notify after detection.|
 |4.Should it be battery based or AC source?|Either one of them will work.|
 |5.Should it be automatic?|Yes.|
-|6.What should be the size of the bot?|It should compact****|
+|6.What should be the size of the bot?|It should compact|
 |7.What should be the weight of the bot?|Around 5 kg.|
 |8.Should it be portable?|Yes.|
 |9.What should be the materials used?|Plastic,cardboard or aluminium.|

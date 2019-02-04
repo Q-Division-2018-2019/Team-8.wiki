@@ -16,13 +16,13 @@
 |9.What type of materials do you expect the machine to be made of?|Plastic,cardboard or aluminium.|
 |10.How many colors should it be able to sort?|It should be able to sort 3 to 5 colors.|
 |11.How many marbles should it sort in a minute?|It should be able to sort atleast 5 gems(chocolate)per minute.|
-|12.What is the approximate size of the marble?|The size of each marble should be less than 1cm radius.|
-|13.What is the approximate weight of the marble?|The weight of each marble will be less than 20gm.|
-|14.Should it display the count of marbles after sorting?|Yes it should display the count of marbles after sorting.|
+|12.What is the approximate size of the gem?|The size of each marble should be less than 1cm radius.|
+|13.What is the approximate weight of the marble?|The weight of each gem will be less than 20gm.|
+|14.Should it display the count of marbles after sorting?|Yes it should display the count of gems after sorting.|
 |15.How do you want marbles to be stored after sorting?|It should store marbles in a container.|
 |16.Should it sort one type or multiple types of marbles?|It should sort only one type of marbles.|
 |17.What should be the carrying capacity of the machine?|It should have a carrying capacity of about 30 marbles.|
-|18.whether it should display marble count of each colour?|yes| 
+|18.whether it should display gems count of each colour?|yes| 
 ***
 
 ## Information Obtained through the survey and customer interaction
@@ -76,7 +76,7 @@ Design a machine which can detect different colors automatically in short period
 ## 1.4 Establish functions
 1. The prototype must detect 3 different colors.
 1. It should be able to notify after the sorting is completed.
-1. It should be able to sort multiple marbles at a time.
+1. It should be able to sort multiple gems at a time.
 ***
 
 ### Problem defination version 1.3

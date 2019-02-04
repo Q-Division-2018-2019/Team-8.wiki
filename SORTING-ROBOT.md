@@ -1,8 +1,8 @@
 
 # PROBLEM DEFINITION 
-## NEED STATEMENT : SORTING BOT
 ***
 
+## NEED STATEMENT : SORTING BOT
 |QUESTIONS|ANSWERS|
 |-|-|
 |1.How will the sorting bot be used?|To sort colors of different materials.|

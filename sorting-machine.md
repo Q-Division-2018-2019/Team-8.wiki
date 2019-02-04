@@ -91,18 +91,20 @@ This ZYSZ marble and griotte linear vibrating sorting machine  use excellent vib
 
 ## **3.DIY**
 
-1.Marble sorting machine
+### **1.Marble sorting machine**
 
 ![](https://d1ca4yhhe0xc0x.cloudfront.net/blog/graphics/2017-activity-marble-sorting-machine.png)
 
 In the Gravity-Powered Sorting Machine is to sort plastic beads (or marbles) of different sizes into separate cups. The machine will use size as the limiting property, based on the size marbles are segregated.
 
-2.wooden marble sorting machine
+### **2.wooden marble sorting machine**
 
 https://youtu.be/HrIfZrDe788
+
 in 2009, Paul Grundbacher of Switzerland  built amazing marble machines. Crafted almost entirely from wood, each machine moves marbles about in a different and inventive way—“Qatro” shoots and catches marbles, “Stockwerke” advances them up a series of moving floors, “Chaos” does a bit a everything.
 
 ### **3.Marble Sorting Machine**
+
 ![](https://cdn.instructables.com/FSB/1OJV/IX0PVMKL/FSB1OJVIX0PVMKL.LARGE.jpg?auto=webp)
 
 It is a magical marble sorting machine, using a color sensor fom Adafruit, type TCS34725 and a Leonardo Arduino from Littlebits. The machine sorts four different colors and it also counts the number of marbles per color. All electronic parts are made with Littlebits.

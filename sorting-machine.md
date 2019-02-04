@@ -88,7 +88,6 @@ This ZYSZ marble and griotte linear vibrating sorting machine  use excellent vib
 ### **7.skittles sorting machine**
 
 ![](https://www.designboom.com/wp-content/uploads/2013/01/skittles1.jpg)
-![](https://tse4.mm.bing.net/th?id=OIP.DD_2c-Q-n8kHK2SGsfRTSgHaFD&pid=15.1&P=0&w=267&h=183)
 
 ## **3.DIY**
 

@@ -65,6 +65,9 @@ Raspberry PI with a PI cam does the colour recognition.  An Arduino opens and cl
 
 10.https://youtu.be/T1bpafUsP7Y
 
+M&M sorting machine. A high torque motor rotates a plate that sends M&M through a hole one at a time. As the M&Ms fall an iPhone distinguish the colours. The iPhone communicates with an Arduino via a bluetooth board, and the Arduino then uses a relay to fire off electromagnet controlled gates to send the M&Ms into the correct chute.
+
+
 ## **2.Existing solutions**
 
 ### **1.CCD Color Sorter Automatic Machine**

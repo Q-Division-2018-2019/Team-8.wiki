@@ -19,9 +19,9 @@
 |12.What is the approximate size of the gem?|The size of each marble should be less than 1cm radius.|
 |13.What is the approximate weight of the marble?|The weight of each gem will be less than 20gm.|
 |14.Should it display the count of marbles after sorting?|Yes it should display the count of gems after sorting.|
-|15.How do you want marbles to be stored after sorting?|It should store marbles in a container.|
-|16.Should it sort one type or multiple types of marbles?|It should sort only one type of marbles.|
-|17.What should be the carrying capacity of the machine?|It should have a carrying capacity of about 30 marbles.|
+|15.How do you want marbles to be stored after sorting?|It should store gems in a container.|
+|16.Should it sort one type or multiple types of marbles?|It should sort only one type of gems.|
+|17.What should be the carrying capacity of the machine?|It should have a carrying capacity of about 30 gems.|
 |18.whether it should display gems count of each colour?|yes| 
 ***
 

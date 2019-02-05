@@ -104,6 +104,8 @@ This ZYSZ marble and griotte linear vibrating sorting machine  use excellent vib
 
 ![](https://static.reviewmylife.co.uk/2014/1221/mandm-sorting-machine-front-12.jpg)
 
+here  there is use of an iPhone to capture the colour of the M&M as it is in free fall. As it is still falling the iPhone talks to a Bluetooth module attached to an Arduino and that fires off the correct electromagnet controlled gate. This sends the M&M into the correct pot. Even though this is just a rough prototype it is reasonably fast because the colour recognition and path that the M&M takes down the chute is decided and determined whilst the M&M is moving under gravity. 
+
 ### **7.skittles sorting machine**
 
 ![](https://www.designboom.com/wp-content/uploads/2013/01/skittles1.jpg)

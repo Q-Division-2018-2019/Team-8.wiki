@@ -59,6 +59,10 @@ It's pretty quick and sorts about 2 pieces of candy per second. It uses Arduino 
 
 9.https://youtu.be/wL0VvoQ6kww
 
+This was made using a laser cutter and 3d printing. 
+Raspberry PI with a PI cam does the colour recognition.  An Arduino opens and closes the gates.
+
+
 10.https://youtu.be/T1bpafUsP7Y
 
 ## **2.Existing solutions**

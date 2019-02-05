@@ -41,6 +41,8 @@ The Color sorting machine using Arduino is a fascinating and renowned project fo
 
 6.https://youtu.be/KEzd0vXOQpc
 
+It is a gems sorting machine , it uses the technique of sensing the colour of gems and droping them in specified container.This machine also has display count of gems sorted.
+
 7.https://youtu.be/Q6NQqGH1LBY
 
 8.https://youtu.be/ceGlMV4sHnk

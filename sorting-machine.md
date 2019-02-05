@@ -45,6 +45,12 @@ It is a gems sorting machine , it uses the technique of sensing the colour of ge
 
 7.https://youtu.be/Q6NQqGH1LBY
 
+Gravity Separators Candy, Skittles and M&M's sorter machines prototype.
+one microcontroller Parallax Propeller Activity Board 32910-RT, 
+one color & light sensor Parallax ColorPAL 28380-RT,
+and three Parallax standard servos 900-00005-RT,
+mechanical, made with Lexan cut with CNC Machine.
+
 8.https://youtu.be/ceGlMV4sHnk
 
 9.https://youtu.be/wL0VvoQ6kww

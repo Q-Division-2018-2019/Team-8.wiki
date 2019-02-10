@@ -1,6 +1,7 @@
 # **1.Problem Definition**
 # **1.1 Need statement**
-Industries are looking for automatic colour sensing machine to segregate the gems for the fast rate of production. Atleast the machine should be able to sort and sense three different colour gems.It should be light weight, and should be portable.
+Industries are looking for automatic colour sensing machine to segregate the gems for the fast rate of production. 
+The machine should be able to sort and sense three different colours of gems.It should be light weight and be portable.
 
 ## **Pertinent Information**
 

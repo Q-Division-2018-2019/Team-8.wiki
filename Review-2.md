@@ -7,8 +7,11 @@ Industries are looking for automatic colour sensing machine to segregate the gem
 Task 2.2: List the inputs, outputs of the system and represent black box model 
 |Inputs|Outputs|
 |------|-------|
-|1. Electric Power supply| sorted gems|2. Multicoloured Gems	2.Display of colour|3. Display number of gems
-
-	3. Display number of gems
-.	4.Indication of storage capacity
+|1. Electric Power supply| sorted gems||3. Display number of gems
+|                        |            |
+|2. Multicoloured Gems	 |2.Display of colour|
+|                        |                    |
+|3.                      |3. Display number of gems|
+|                        |                         |
+|4.	                 |4.Indication of storage capacity|
 

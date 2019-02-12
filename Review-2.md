@@ -22,5 +22,6 @@ Task 2.3: List the functions .
 |3.it should be able to display the colour sorted.|
 |4.it should be able to indicate after filling the container.|
 
+|Draw the functional tree|
 
 

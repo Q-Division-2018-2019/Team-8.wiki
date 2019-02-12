@@ -13,6 +13,8 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 |                        |3. Display number of gems|                      
 |	                 |4.Indication of storage capacity|
 
+![capture](https://user-images.githubusercontent.com/46922756/52653759-a5441800-2f16-11e9-997c-6367032ac6cd.PNG)
+
 Task 2.3: List the functions .
 |-|
 |1.It should be able sense the given colours of gems.|
@@ -20,5 +22,5 @@ Task 2.3: List the functions .
 |3.it should be able to display the colour sorted.|
 |4.it should be able to indicate after filling the container.|
 
-Draw the functional tree
+
 

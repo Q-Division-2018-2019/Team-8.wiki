@@ -22,6 +22,11 @@ Task 2.3: List the functions .
 |3.it should be able to display the colour sorted.|
 |4.it should be able to indicate after filling the container.|
 
-|Draw the functional tree|
+   Draw the functional tree
+       
+![1](https://user-images.githubusercontent.com/46922756/52654150-695d8280-2f17-11e9-983b-73b89b83c965.PNG)
 
+2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
+
+  
 

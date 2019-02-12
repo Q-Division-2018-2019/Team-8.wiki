@@ -16,3 +16,4 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 |                        |                         |
 |	                 |4.Indication of storage capacity|
 
+

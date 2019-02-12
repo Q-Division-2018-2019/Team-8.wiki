@@ -35,3 +35,21 @@ Task 2.4: Complete the morphological chart by exploring the other alternative me
 
   
 
+![cap](https://user-images.githubusercontent.com/46922756/52654560-3ebff980-2f18-11e9-97b5-e583bcd50209.PNG)
+
+
+Draw concept 1
+
+![exploration](https://user-images.githubusercontent.com/46922756/52654926-11278000-2f19-11e9-8908-9eeb22f0e415.jpg)
+
+Draw concept 2
+
+![explor](https://user-images.githubusercontent.com/46922756/52654986-31efd580-2f19-11e9-9df1-f9ad20ab4ad3.jpg)
+
+Draw concept 3
+
+![explo](https://user-images.githubusercontent.com/46922756/52655207-a591e280-2f19-11e9-9934-36d5065b1951.jpg)
+
+Draw concept 4
+
+![concept 4](https://user-images.githubusercontent.com/46922756/52655328-ebe74180-2f19-11e9-94a7-b8c61098804c.jpeg)

@@ -8,7 +8,7 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 
 |Inputs|Outputs|
 |------|-------|
-|1. Electric Power supply| sorted gems||3. Display number of gems|
+|1. Electric Power supply| 1.sorted gems||3. Display number of gems|
 |                        |            |
 |2. Multicoloured Gems	 |2.Display of colour|
 |                        |                    |

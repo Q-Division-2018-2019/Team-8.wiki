@@ -18,6 +18,7 @@ Task 2.2: List the inputs, outputs of the system and represent black box model
 
 Task 2.3: List the functions .
 
+|----------------------------------------------------|
 |1.It should be able sense the given colours of gems.|
 |2.It should be able count the no of gems sorted.|
 |3.it should be able to display the colour sorted.|

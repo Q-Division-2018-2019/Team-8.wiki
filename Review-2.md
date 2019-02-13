@@ -44,10 +44,12 @@ Draw concept 1
 
 |Functions|Means selected|
 |-|-|
-|1.Tansport gems to sorting area|Funnel|
-|2.Sorting|RGB sensor|
-|3.Store Gems|Cups|
-|4.Indication of completion|LED Light|
+|Tansport gems to sorting area|Funnel|
+|Sorting|RGB sensor|
+|Store Gems|Cups|
+|Indication of completion|LED Light|
+
+
 
 Draw concept 2
 
@@ -64,11 +66,22 @@ Draw concept 3
 
 ![explo](https://user-images.githubusercontent.com/46922756/52655207-a591e280-2f19-11e9-9934-36d5065b1951.jpg)
 
-|Functionc|Means Selected|
-|Transport of gems to sorting area|
+|Functions|Means Selected|
+|-|-|
+|Transport of gems to sorting area|Water Bottle Hopper|
+|Sorting|Gates|
+|Store gems|Bins|
+|Indication of completion|Mechanical counter|
+
+
 
 Draw concept 4
 
 ![concept 4](https://user-images.githubusercontent.com/46922756/52655328-ebe74180-2f19-11e9-94a7-b8c61098804c.jpeg)
 
+|Functions|Means selected|
+|-|-|
+|Transport of gems to sorting area|Hopper servo|
+|Sorting|RGB sensor|
+|Store Gems|
 

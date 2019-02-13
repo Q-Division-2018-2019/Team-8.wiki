@@ -83,5 +83,6 @@ Draw concept 4
 |-|-|
 |Transport of gems to sorting area|Hopper servo|
 |Sorting|RGB sensor|
-|Store Gems|
+|Store Gems|Cups|
+|Indication of completion|Reciept|
 

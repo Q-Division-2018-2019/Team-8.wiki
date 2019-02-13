@@ -42,6 +42,13 @@ Draw concept 1
 
 ![exploration](https://user-images.githubusercontent.com/46922756/52654926-11278000-2f19-11e9-8908-9eeb22f0e415.jpg)
 
+|Function|Means selected|
+|-|-|
+|1.Tansport gems to sorting area|Funnel|
+|2.Sorting|RGB sensor|
+|3.Store Gems|Cups|
+|4.Indication of completion|LED Light|
+
 Draw concept 2
 
 ![explor](https://user-images.githubusercontent.com/46922756/52654986-31efd580-2f19-11e9-9df1-f9ad20ab4ad3.jpg)

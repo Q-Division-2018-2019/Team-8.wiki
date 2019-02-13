@@ -24,7 +24,7 @@ Task 2.3: List the functions .
 
    Draw the functional tree
        
-![1](https://user-images.githubusercontent.com/46922756/52654150-695d8280-2f17-11e9-983b-73b89b83c965.PNG)
+![capture](https://user-images.githubusercontent.com/46922909/52683547-2926f000-2f69-11e9-9993-cb560a0b8669.PNG)
 
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
  

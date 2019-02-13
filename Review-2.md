@@ -63,7 +63,7 @@ Draw concept 2
 |Transporting of gems to sorting area|Charger Drop|
 |Sorting|RGB Sensor|
 |Store Gems|Boxes|
-|Indication of Completioon|Voice|
+|Indication of Completioon|Beep (sound)|
 
 
 

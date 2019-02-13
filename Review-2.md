@@ -29,7 +29,8 @@ Task 2.3: List the functions .
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
  
 
-![capture12](https://user-images.githubusercontent.com/46922909/52689296-b1b08b00-2f7f-11e9-883a-6faf0398d3d0.PNG)
+![capture12](https://user-images.githubusercontent.com/46922909/52689369-f1777280-2f7f-11e9-80ee-04c157217283.PNG)
+
 
 Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions. (You are allowed to use internet to explore means)
 

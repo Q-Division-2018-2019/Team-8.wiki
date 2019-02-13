@@ -53,9 +53,19 @@ Draw concept 2
 
 ![explor](https://user-images.githubusercontent.com/46922756/52654986-31efd580-2f19-11e9-9df1-f9ad20ab4ad3.jpg)
 
+|Functions|Means Selected|
+|-|-|
+|Transporting of gems to sorting area|Charger Drop|
+|Sorting|RGB Sensor|
+|Store Gems|Boxes|
+|Indication of Completioon|Voice|
+
 Draw concept 3
 
 ![explo](https://user-images.githubusercontent.com/46922756/52655207-a591e280-2f19-11e9-9934-36d5065b1951.jpg)
+
+|Functionc|Means Selected|
+|Transport of gems to sorting area|
 
 Draw concept 4
 

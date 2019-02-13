@@ -42,6 +42,7 @@ Draw concept 1
 
 ![exploration](https://user-images.githubusercontent.com/46922756/52654926-11278000-2f19-11e9-8908-9eeb22f0e415.jpg)
 
+
 |Functions|Means selected|
 |-|-|
 |Tansport gems to sorting area|Funnel|
@@ -51,9 +52,11 @@ Draw concept 1
 
 
 
+
 Draw concept 2
 
 ![explor](https://user-images.githubusercontent.com/46922756/52654986-31efd580-2f19-11e9-9df1-f9ad20ab4ad3.jpg)
+
 
 |Functions|Means Selected|
 |-|-|
@@ -62,9 +65,12 @@ Draw concept 2
 |Store Gems|Boxes|
 |Indication of Completioon|Voice|
 
+
+
 Draw concept 3
 
 ![explo](https://user-images.githubusercontent.com/46922756/52655207-a591e280-2f19-11e9-9934-36d5065b1951.jpg)
+
 
 |Functions|Means Selected|
 |-|-|
@@ -79,10 +85,12 @@ Draw concept 4
 
 ![concept 4](https://user-images.githubusercontent.com/46922756/52655328-ebe74180-2f19-11e9-94a7-b8c61098804c.jpeg)
 
+
 |Functions|Means selected|
 |-|-|
 |Transport of gems to sorting area|Hopper servo|
 |Sorting|RGB sensor|
 |Store Gems|Cups|
 |Indication of completion|Reciept|
+
 

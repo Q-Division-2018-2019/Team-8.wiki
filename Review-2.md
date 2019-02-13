@@ -69,7 +69,8 @@ Draw concept 2
 
 Draw concept 3
 
-![explo](https://user-images.githubusercontent.com/46922756/52655207-a591e280-2f19-11e9-9934-36d5065b1951.jpg)
+
+![whatsapp image 2019-02-13 at 8 29 54 am](https://user-images.githubusercontent.com/46922909/52683823-1b259f00-2f6a-11e9-9f71-a7382fe45a30.jpeg)
 
 
 |Functions|Means Selected|

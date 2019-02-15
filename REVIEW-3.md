@@ -22,7 +22,7 @@ Weightage for the Objectives:
 
 PUGH chart:
 
-|Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
+|Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |-|-|-|-|-|-|
 |Automatic|9|++|+|--|DATUM|
 |Ease of use|7|+|+|+|DATUM|
@@ -33,3 +33,29 @@ PUGH chart:
 |-Score|-|2|8|28|-|
 |Total|-|33|12|17|-|
 
+The Best concept selected is : Design 1
+
+## Justification : 
+
+|Design No.|Objective|Score given|Justification|
+|-|-|-|-|
+|1|Automatic|-|-|
+||Ease of use|-|-|
+||speed|-|-|
+||portable|-|-|
+||cost|-|-| 
+|2|Automatic|-|-|
+||Ease of use|-|-|
+||speed|-|-|
+||portable|-|-|
+||cost|-|-| 
+|3|Automatic|-|-|
+||Ease of use|-|-|
+||speed|-|-|
+||portable|-|-|
+||cost|-|-| 
+|4|Automatic|-|-|
+||Ease of use|-|-|
+||speed|-|-|
+||portable|-|-|
+||cost|-|-|  

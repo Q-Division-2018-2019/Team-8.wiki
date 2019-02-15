@@ -13,7 +13,7 @@ Fig.1
 |sr.no|Function|Subfunction|
 |-----|--------|-----------|
 |1|User action|1.switch for on and off|
-| |           |2.supply of AC voltage |
+| |           |2.supply of AC voltage to system|
 |2|Sorting|1.sensing the gems colour|
 | |       |2.Dispensing gems to the respective container|
 | |       |3.Storing the sorted gems|

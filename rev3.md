@@ -7,3 +7,7 @@
 
 # **Selection of design**
 According to the PUGH chart,design 1 scores the highest and is the best among the 4 designs.so, design 1 is selected.
+![](https://user-images.githubusercontent.com/46922909/52652782-be4bc980-2f14-11e9-8244-52e17a82d7d2.jpeg)
+Fig.1
+
+# **FUNCTION TREE******

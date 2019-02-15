@@ -44,12 +44,12 @@ The Best concept selected is : Design 1
 ||speed|+6|-|
 ||portable|+4|-|
 ||cost|-2|-|
-|2|Automatic|-|-|
-||Ease of use|-|-|
-||speed|-|-|
-||portable|-|-|
-||cost|-|-| 
-|3|Automatic|-|-|
+|2|Automatic|+9|-|
+||Ease of use|+7|-|
+||speed|-6|-|
+||portable|+4|-|
+||cost|-2|-| 
+|3|Automatic|-18|-|
 ||Ease of use|-|-|
 ||speed|-|-|
 ||portable|-|-|

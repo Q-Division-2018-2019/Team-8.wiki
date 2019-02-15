@@ -44,7 +44,6 @@ The Best concept selected is : Design 1
 ||speed|+6|-|
 ||portable|+4|-|
 ||cost|-2|-|
- 
 |2|Automatic|-|-|
 ||Ease of use|-|-|
 ||speed|-|-|

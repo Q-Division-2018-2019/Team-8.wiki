@@ -17,3 +17,7 @@ Fig.1
 |2|Sorting|1.sensing the gems colour|
 | |       |2.Dispensing gems to the respective container|
 | |       |3.Storing the sorted gems|
+|3|counting|1.record the number of gems sorted|
+|4|Displaying|1.Display the number of gems sorted|
+| |          |2.Display the colour of gems sorted|
+| |          |3.Display the process completion|

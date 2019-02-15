@@ -39,7 +39,7 @@ The Best concept selected is : Design 1
 
 |Design No.|Objective|Score given|Justification|
 |-|-|-|-|
-|1|Automatic|-|-|
+|1|Automatic|+18||
 ||Ease of use|-|-|
 ||speed|-|-|
 ||portable|-|-|

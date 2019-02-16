@@ -39,11 +39,11 @@ The Best concept selected is : Design 1
 
 |Design No.|Objective|Score given|Justification|
 |-|-|-|-|
-|1|Automatic|+18| As it is 
-||Ease of use|-+7|-|
-||speed|+6|-|
-||portable|+4|-|
-||cost|-2|-|
+|1|Automatic|+18|As the model  
+||Ease of use|+7| |
+||speed|+6||
+||portable|+4|this model is compact|
+||cost|-2|they are expensive standard parts used|
 |2|Automatic|+9|-|
 ||Ease of use|+7|-|
 ||speed|-6|-|

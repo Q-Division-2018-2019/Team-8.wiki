@@ -6,7 +6,7 @@ Fig.1
 
 # **FUNCTION TREE:**
 
-
+![](https://user-images.githubusercontent.com/46915021/52899381-64e2e380-320f-11e9-9362-264cef79fb59.png)
 ## **FUNCTION AND SUBFUNCTION**
 
 |sr.no|Function|Subfunction|

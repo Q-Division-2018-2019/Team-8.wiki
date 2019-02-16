@@ -50,15 +50,15 @@ The Best concept selected is : Design 1
 ||portable|+4|-|
 ||cost|-2|-| 
 |3|Automatic|-18|-|
-||Ease of use|-|-|
-||speed|-|-|
-||portable|-|-|
-||cost|-|-| 
-|4|Automatic|-|-|
-||Ease of use|-|-|
-||speed|-|-|
-||portable|-|-|
-||cost|-|-|
+||Ease of use|-7|-|
+||speed|+6|-|
+||portable|+4|-|
+||cost|-4|-| 
+|4|Automatic|D|-|
+||Ease of use|D|-|
+||speed|D|-|
+||portable|D|-|
+||cost|D|-|
 
 # **Selection of design**
 ## **According to the PUGH chart,design 1 scores the highest and is the best among the 4 designs.so, design 1 is selected.**

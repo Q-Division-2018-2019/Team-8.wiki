@@ -40,13 +40,13 @@ The Best concept selected is : Design 1
 |Design No.|Objective|Score given|Justification|
 |-|-|-|-|
 |1|Automatic|+18|As the model  
-||Ease of use|+7| |
-||speed|+6||
+||Ease of use|+7|This design doesn't include complicated user actions|
+||speed|+6|Its speed is normal enough to sort the gems||
 ||portable|+4|this model is compact|
-||cost|-2|they are expensive standard parts used|
-|2|Automatic|+9|-|
-||Ease of use|+7|-|
-||speed|-6|-|
+||cost|-2|Mechanism is simple and so the cost of construction is less| |
+|2|Automatic|+9||
+||Ease of use|+7|this|
+||speed|-6|less speed |
 ||portable|+4|-|
 ||cost|-2|-| 
 |3|Automatic|-18|-|

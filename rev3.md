@@ -21,3 +21,7 @@ Fig.1
 |5|Displaying|1.Display the number of gems sorted|
 | |          |2.Display the colour of gems sorted|
 | |          |3.Display the process completion|
+
+# **Clustering of systems**
+
+                             ### **DESIGN BOT**

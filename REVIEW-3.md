@@ -28,7 +28,7 @@ PUGH chart:
 |Ease of use|7|+|+|+|DATUM|
 |Speed|6|+|-|-|DATUM|
 |Portable|4|+|+|-|DATUM|
-|Cost|2|-|-|++|DATUM|
+|Cost|2|-|++|+|DATUM|
 |+Score|-|35|20|11|-|
 |-Score|-|2|8|28|-|
 |Total|-|33|12|17|-|
@@ -42,15 +42,15 @@ The Best concept selected is : Design 1
 |1|Automatic|+18|As the model  
 ||Ease of use|+7|This design doesn't include complicated user actions|
 ||speed|+6|Its speed is normal enough to sort the gems||
-||portable|+4|this model is compact|
-||cost|-2|Mechanism is simple and so the cost of construction is less| |
+||portable|+4|By appearance the model seems very compact.so the machine is portable| 
+||cost|-2|As seen in the design,Highly standard parts are used which can cost more.|
 |2|Automatic|+9||
 ||Ease of use|+7|this|
 ||speed|-6|less speed |
 ||portable|+4|-|
-||cost|-2|-| 
-|3|Automatic|-18|-|
-||Ease of use|-7|-|
+||cost|+2|As the design shows,there are very less components used and the machine is made up cardboard.Hence,the machine does not cost more.| 
+|3|Automatic|-18|This machine working inlcudes manual work.Hence,the machine may not be as automatic as compared to other machines|
+||Ease of use|-7|There is less usage of mechanical parts seen.so it is not much easy to do without |
 ||speed|+6|-|
 ||portable|+4|-|
 ||cost|-4|-| 

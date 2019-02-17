@@ -90,3 +90,41 @@ Fig.1
 ![](https://user-images.githubusercontent.com/46915021/52900460-ee001780-321b-11e9-84b8-c1a1d2e381f3.png)
 Fig.2
 
+### Subsystems Identified
+
+1.Sorting unit 
+2.Counting unit 
+3.Storage unit
+
+## Interactions between SUbsystems
+
+### 1.Sorting unit
+||counting unit|storage unit|
+|-|-|-|
+|Material|||
+|Data|||
+|Energy|||
+|Spatial arrangements|||
+
+Justifications:
+
+
+### 2.Counting unit
+||Sorting unit|Storage unit|
+|-|-|-|
+|Material|||
+|Data|||
+|Energy|||
+|Spatial arrangements|||
+
+Justifications:
+
+### 3.Storage unit
+||Sorting unit|Counting unit|
+|-|-|-|
+|Material|||
+|Data|||
+|Energy|||
+|Spatial arrangements|||
+
+Justifications:

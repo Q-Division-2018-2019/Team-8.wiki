@@ -51,7 +51,7 @@ The Best concept selected is : Design 1
 ||portable|+4|Though the machine is shown compact.It is not much comfortable to carry.|
 ||
 |3|Automatic|-18|This machine working inlcudes manual work.Hence,the machine may not be as automatic as compared to other machines|
-||Ease of use|+7|There is less usage of mechanical parts seen.so it is not much easy to do without |
+||Ease of use|+7|There is less usage of mechanical parts seen.so it is not much easy to do without the mechanical parts.|
 ||speed|-6|This machine is manually operated,soo the speed is very slow|
 ||Cost|+10|The machine does not include much of electronic components.The expense of the machine can be less.|
 ||Portable|+3|-| 
@@ -129,3 +129,4 @@ Justifications:
 |Spatial arrangements|||
 
 Justifications:
+Storage unit-->

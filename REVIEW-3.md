@@ -44,8 +44,8 @@ The Best concept selected is : Design 1
 ||speed|+6|Its speed is normal enough to sort the gems|| 
 ||cost|+5|As seen in the design,Highly standard parts are used which are expensive.|
 ||portable|+3|since the model seems very compact.The machine can be portable|
-|2|Automatic|+9|It is |
-||Ease of use|+7|It is very easy as it shown in the design||
+|2|Automatic|+9|Its not Automatic|
+||Ease of use|+7|It is not much easy bcoz storage unit is too small||
 ||speed|-6|Use of high standard motors to increase the speed is not seen||
 ||cost|+10|This design includes very less components and the machine is made up cardboard.Hence,the machine does not cost more.|| 
 ||portable|+4|Though the machine is shown compact.It is not much comfortable to carry.|

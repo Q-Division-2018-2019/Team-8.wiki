@@ -46,10 +46,10 @@ The Best concept selected is : Design 1
 ||portable|+3| As the model seems very compact.the machine is portable|
 |2|Automatic|+9||
 ||Ease of use|+7||
-||speed|-6|less speed |
-|cost|+10|This design includes very less components and the machine is made up cardboard.Hence,the machine does not cost more.| 
+||speed|-6|less speed||
+||cost|+10|This design includes very less components and the machine is made up cardboard.Hence,the machine does not cost more.|| 
 ||portable|+4|Though the machine is shown compact.It is not much comfortable to carry.|
-|
+||
 |3|Automatic|-18|This machine working inlcudes manual work.Hence,the machine may not be as automatic as compared to other machines|
 ||Ease of use|+7|There is less usage of mechanical parts seen.so it is not much easy to do without |
 ||speed|-6|This machine is manually operated,soo the speed is very slow|

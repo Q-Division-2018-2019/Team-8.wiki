@@ -17,8 +17,8 @@ Weightage for the Objectives:
 |Automatic|9|
 |Ease of use|7|
 |Speed|6|
-|Portable|4|
-|Cost|2|
+|Cost|5|
+|Portable|3|
 
 PUGH chart:
 
@@ -27,11 +27,11 @@ PUGH chart:
 |Automatic|9|++|+|--|DATUM|
 |Ease of use|7|+|+|+|DATUM|
 |Speed|6|+|-|-|DATUM|
-|Portable|4|+|+|-|DATUM|
-|Cost|2|-|++|+|DATUM|
-|+Score|-|35|20|11|-|
-|-Score|-|2|8|28|-|
-|Total|-|33|12|17|-|
+|Cost|5|-|++|+|DATUM|
+|Portable|3|+|+|+|DATUM|
+|+Score|-|34|29|15|-|
+|-Score|-|5|6|24|-|
+|Total|-|29|24|-9|-|
 
 The Best concept selected is : Design 1
 

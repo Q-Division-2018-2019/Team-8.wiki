@@ -39,19 +39,19 @@ The Best concept selected is : Design 1
 
 |Design No.|Objective|Score given|Justification|
 |-|-|-|-|
-|1|Automatic|+18|As the model includes power of/on button,It as automatically regulated further by user actions|   
+|1|Automatic|+18|The model includes power of/on button,the functions are automatically performed by the setup|   
 ||Ease of use|+7|This design doesn't include complicated user actions|
 ||speed|+6|Its speed is normal enough to sort the gems|| 
-||cost|-5|As seen in the design,Highly standard parts are used which are expensive.|
+||cost|-5|As seen in the design,more number of components are used which are expensive.|
 ||portable|+3|since the model seems very compact.The machine can be portable|
-|2|Automatic|+9|Its not Automatic|
-||Ease of use|+7|It is not much easy because storage unit is too small||
-||speed|-6|Use of high standard motors to increase the speed is not seen||
-||cost|+10|This design includes very less components,where the .|| 
+|2|Automatic|+9|It is automatic but working of system is slow|
+||Ease of use|+7|It is not much easy because storage unit is too small|
+||speed|-6|Use of high standard motors to increase the speed is not seen|
+||cost|+10|This design includes very less components,hence its not much expensive.|| 
 ||portable|+3|Though the machine is shown compact.It is not much comfortable to carry.|
 ||
 |3|Automatic|-18|This machine working inlcudes manual work.Hence,the machine may not be as automatic as compared to other machines|
-||Ease of use|+7|There is less usage of mechanical parts seen.so it is not much easy to do without the mechanical parts.|
+||Ease of use|+7|There is less usage of mechanical parts seen.so the working of system is not easy without the mechanical parts.|
 ||speed|-6|This machine is manually operated,soo the speed is very slow|
 ||Cost|+5|The machine does not include much of electronic components.The expense of the machine can be less.|
 ||Portable|+3|The parts of the bot are not arranged in a proper way,which is not easy to carry | 
@@ -61,15 +61,19 @@ The Best concept selected is : Design 1
 ||Cost|D|-|
 ||Portable|D|-|
 
+## Selection of design
+
+### according to the PUGH chart , design 1 scores the highest and is best among the 4 designs.so,design 1 is selected.
+
 ![](https://user-images.githubusercontent.com/46922909/52652782-be4bc980-2f14-11e9-8244-52e17a82d7d2.jpeg)
 Fig.1
 
-
+## Functional tree:
 
 ![](https://user-images.githubusercontent.com/46915021/52862050-37882e00-315a-11e9-9887-d365e8d79cd8.png)
 
 
-
+### Clustering of the systems:
 
 ![](https://user-images.githubusercontent.com/46915021/52900460-ee001780-321b-11e9-84b8-c1a1d2e381f3.png)
 Fig.2

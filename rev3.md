@@ -32,4 +32,15 @@ Fig.2
 ## **Component hierarchy**
 
 
-![](https://user-images.githubusercontent.com/46915021/52925063-70402700-3355-11e9-948f-0ee771f54734.png)
+![](https://user-images.githubusercontent.com/46915021/52925063-70402700-3355-
+11e9-948f-0ee771f54734.png)
+
+
+
+Sorting unit-->storage unit(material):after sorting  material(gems) are transferred to the storage unit and gems are collected in specific container.
+
+Sorting-->storage unit(Data):after sorting of gems the data is sent to the storage unit to store the specific coloured gems in specified container.
+
+Sorting-->storage unit(energy):from sorting unit there is transfer of energy to storage unit in order to rotate the feeding tube to dispense the gems in container.
+
+Sorting-->storage unit(spatial arrangement):sorting and storage unit they are connected to each other so that after sorting of gems they are stored in container. 

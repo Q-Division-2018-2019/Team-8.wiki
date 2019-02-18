@@ -105,11 +105,19 @@ Fig.2
 ||counting unit|storage unit|
 |-|-|-|
 |Material|0|1|
-|Data|1|0|
+|Data|0|1|
 |Energy|0|1|
 |Spatial arrangements|0|1|
 
 Justifications:
+
+Sorting unit-->storage unit(material):after sorting  material(gems) are transferred to the storage unit and gems are collected in specific container.
+
+Sorting-->storage unit(Data):after sorting of gems the data is sent to the storage unit to store the specific coloured gems in specified container.
+
+Sorting-->storage unit(energy):from sorting unit there is transfer of energy to storage unit in order to rotate the feeding tube to dispense the gems in container.
+
+Sorting-->storage unit(spatial arrangement):sorting and storage unit they are connected to each other so that after sorting of gems they are stored in container. 
 
 
 ### 2.Counting unit

@@ -61,32 +61,15 @@ The Best concept selected is : Design 1
 ||Cost|D|-|
 ||Portable|D|-|
 
-# **Selection of design**
-## **According to the PUGH chart,design 1 scores the highest and is the best among the 4 designs.so, design 1 is selected.**
 ![](https://user-images.githubusercontent.com/46922909/52652782-be4bc980-2f14-11e9-8244-52e17a82d7d2.jpeg)
 Fig.1
 
-# **FUNCTION TREE:**
+
 
 ![](https://user-images.githubusercontent.com/46915021/52862050-37882e00-315a-11e9-9887-d365e8d79cd8.png)
 
-## **FUNCTION AND SUBFUNCTION**
 
-|sr.no|Function|Subfunction|
-|-----|--------|-----------|
-|1|User action|1.switch for on and off|
-| |           |2.supply of AC voltage to the system|
-|2|Sorting|1.sensing the gems colour|
-| |       |2.Dispensing gems to the respective container|
-| |       |3.Storing the sorted gems|
-|3|counting|1.record the number of gems sorted|
-|4|Displaying|1.Display the number of gems sorted|
-| |          |2.Display the colour of gems sorted|
-| |          |3.Display the process completion|  
 
-# **Clustering of systems**
-
-## **DESIGN-BOT**
 
 ![](https://user-images.githubusercontent.com/46915021/52900460-ee001780-321b-11e9-84b8-c1a1d2e381f3.png)
 Fig.2
@@ -94,7 +77,9 @@ Fig.2
 ### Subsystems Identified
 
 1.Sorting unit 
-2.Counting unit 
+
+2.Counting unit
+ 
 3.Storage unit
 
 ## Interactions between SUbsystems

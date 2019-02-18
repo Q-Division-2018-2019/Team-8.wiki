@@ -72,6 +72,19 @@ Fig.1
 
 ![](https://user-images.githubusercontent.com/46915021/52862050-37882e00-315a-11e9-9887-d365e8d79cd8.png)
 
+|sr.no|Function|Subfunction|
+|-----|--------|-----------|
+|1|User action|1.switch for on and off|
+| |           |2.supply of AC voltage to the system|
+|2|Loading unit|1.Loading the gems to the sorting area|
+|3|Sorting|1.sensing the gems colour|
+| |       |2.Dispensing gems to the respective container|
+| |       |3.Storing the sorted gems|
+|4|counting|1.record the number of gems sorted|
+|5|Displaying|1.Display the number of gems sorted|
+| |          |2.Display the colour of gems sorted|
+| |          |3.Display the process completion|
+
 
 ### Clustering of the systems:
 

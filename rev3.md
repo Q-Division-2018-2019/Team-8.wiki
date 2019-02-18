@@ -32,3 +32,4 @@ Fig.2
 ## **Component hierarchy**
 
 
+![](https://user-images.githubusercontent.com/46915021/52925063-70402700-3355-11e9-948f-0ee771f54734.png)

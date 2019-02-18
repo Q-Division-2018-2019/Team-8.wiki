@@ -136,9 +136,7 @@ Justifications-->Storage unit(spatial arrangement):As after the counting of the 
 |Material|0|0|
 |Data|0|1|
 |Energy|0|0|
-|Spatial arrangements|1|0|
+|Spatial arrangements|0|0|
 
 Justifications:
 Storage unit-->counting unit(data):after the counting of the individual gems sorted the get transfered to the storage unit.the data is shared between the subsystems.both of the functions take place simultaneously the are linked.
-
-Storage unit-->sorting unit(spatial arrangements):

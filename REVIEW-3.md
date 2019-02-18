@@ -91,6 +91,11 @@ Fig.1
 ![](https://user-images.githubusercontent.com/46915021/52900460-ee001780-321b-11e9-84b8-c1a1d2e381f3.png)
 Fig.2
 
+## **Component hierarchy**
+
+![](https://user-images.githubusercontent.com/46915021/52925063-70402700-3355- 11e9-948f-0ee771f54734.png)
+
+
 ### Subsystems Identified
 
 1.Sorting unit 

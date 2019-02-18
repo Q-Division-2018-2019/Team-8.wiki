@@ -47,7 +47,7 @@ The Best concept selected is : Design 1
 |2|Automatic|+9|Its not Automatic|
 ||Ease of use|+7|It is not much easy because storage unit is too small||
 ||speed|-6|Use of high standard motors to increase the speed is not seen||
-||cost|+10|This design includes very less components and the machine is made up cardboard.Hence,the machine does not cost more.|| 
+||cost|+10|This design includes very less components,where the .|| 
 ||portable|+3|Though the machine is shown compact.It is not much comfortable to carry.|
 ||
 |3|Automatic|-18|This machine working inlcudes manual work.Hence,the machine may not be as automatic as compared to other machines|

@@ -104,10 +104,10 @@ Fig.2
 ### 1.Sorting unit
 ||counting unit|storage unit|
 |-|-|-|
-|Material|||
-|Data|||
-|Energy|||
-|Spatial arrangements|||
+|Material|0|1|
+|Data|1|0|
+|Energy|0|1|
+|Spatial arrangements|0|1|
 
 Justifications:
 
@@ -115,20 +115,20 @@ Justifications:
 ### 2.Counting unit
 ||Sorting unit|Storage unit|
 |-|-|-|
-|Material|||
-|Data|||
-|Energy|||
-|Spatial arrangements|||
+|Material|0|0|
+|Data|0|0|
+|Energy|0|0|
+|Spatial arrangements|0|1|
 
 Justifications:
 
 ### 3.Storage unit
 ||Sorting unit|Counting unit|
 |-|-|-|
-|Material|||
-|Data|||
-|Energy|||
-|Spatial arrangements|||
+|Material|0|0|
+|Data|0|1|
+|Energy|0|0|
+|Spatial arrangements|1|0|
 
 Justifications:
 Storage unit-->

@@ -42,19 +42,19 @@ The Best concept selected is : Design 1
 |1|Automatic|+18|As the model includes power of/on button,It as automatically regulated further by user actions|   
 ||Ease of use|+7|This design doesn't include complicated user actions|
 ||speed|+6|Its speed is normal enough to sort the gems|| 
-||cost|+5|As seen in the design,Highly standard parts are used which are expensive.|
+||cost|-5|As seen in the design,Highly standard parts are used which are expensive.|
 ||portable|+3|since the model seems very compact.The machine can be portable|
 |2|Automatic|+9|Its not Automatic|
-||Ease of use|+7|It is not much easy bcoz storage unit is too small||
+||Ease of use|+7|It is not much easy because storage unit is too small||
 ||speed|-6|Use of high standard motors to increase the speed is not seen||
 ||cost|+10|This design includes very less components and the machine is made up cardboard.Hence,the machine does not cost more.|| 
-||portable|+4|Though the machine is shown compact.It is not much comfortable to carry.|
+||portable|+3|Though the machine is shown compact.It is not much comfortable to carry.|
 ||
 |3|Automatic|-18|This machine working inlcudes manual work.Hence,the machine may not be as automatic as compared to other machines|
 ||Ease of use|+7|There is less usage of mechanical parts seen.so it is not much easy to do without the mechanical parts.|
 ||speed|-6|This machine is manually operated,soo the speed is very slow|
-||Cost|+10|The machine does not include much of electronic components.The expense of the machine can be less.|
-||Portable|+3|-| 
+||Cost|+5|The machine does not include much of electronic components.The expense of the machine can be less.|
+||Portable|+3|The parts of the bot are not arranged in a proper way,which is not easy to carry | 
 |4|Automatic|D|-|
 ||Ease of use|D|-|
 ||speed|D|-|

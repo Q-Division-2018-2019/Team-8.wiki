@@ -1,9 +1,12 @@
 # **Bill of Materials(BOM)**
 
 
-| SI.no| Part name| Material with which the part is made of| description about the parts| Quantity required| fabrication process if needed|
+|SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|
+
 |1|micro controller|Arduino mega|AT2560|1|-|
 
-|2|  servo motor|-|GWS Robotic continuous rotation servo,360'|1|-|
+|2|servo motor|-|GWS Robotic continuous rotation servo,360'|1|-|
 
-|3|
+|3|Funnel|plastic/fibre|100mm in diameter(upper slot),1.5cm in diameter(bottom slot)|1|-|
+
+|4|Tube|plastic/fibre|10cm in lenght,1.5cm in diameter|1|-|

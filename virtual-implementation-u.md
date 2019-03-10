@@ -1,7 +1,9 @@
 # **Flow Chart**
 ![](https://user-images.githubusercontent.com/46915021/54087490-42a93500-4379-11e9-9963-eb72f44a055d.png)
 # **Bill of Materials(BOM)**
+
 |SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|
+
 
 |1|micro controller|Arduino mega|AT2560|1|-|
 

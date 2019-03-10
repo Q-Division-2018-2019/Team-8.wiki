@@ -6,6 +6,8 @@ SIDE VIEW
 ![](https://user-images.githubusercontent.com/46915021/54089237-ebad5b00-438c-11e9-8022-8ca389472f27.png)
 BACK VIEW
 
+![](https://user-images.githubusercontent.com/46915021/54089246-0bdd1a00-438d-11e9-8333-d3603639fbdc.png)
+FRONT VIEW
 
 
 

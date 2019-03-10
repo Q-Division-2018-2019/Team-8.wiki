@@ -1,3 +1,5 @@
+# **Flow Chart**
+
 # **Bill of Materials(BOM)**
 |SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|
 
@@ -8,3 +10,4 @@
 |3|Funnel|plastic/fibre|100mm in diameter(upper slot),1.5cm in diameter(bottom slot)|1|-|
 
 |4|Tube|plastic/fibre|10cm in lenght,1.5cm in diameter|1|-|
+

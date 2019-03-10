@@ -1,6 +1,4 @@
 # **Bill of Materials(BOM)**
-
-
 |SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|
 
 |1|micro controller|Arduino mega|AT2560|1|-|

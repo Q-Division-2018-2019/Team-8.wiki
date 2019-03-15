@@ -26,3 +26,5 @@ FRONT VIEW
 
 |4|Tube|plastic/fibre|10cm in lenght,1.5cm in diameter|1|-|
 
+|5|Head screw|-|M3 x 50mm Slot Pan Head Screw DIN 85|20|-|
+

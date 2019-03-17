@@ -9,5 +9,4 @@ SIDE VIEW
 BOTTOM VIEW
 ## FLOW CHART
 ![Screenshot (9)](https://user-images.githubusercontent.com/46936247/54492903-8c9d9800-48f0-11e9-9262-99fc2210800a.png)
-|SI.no|Material made from|Description of part|Quantity Required|pop|
-|-----|------------------|-------------------|-----------------|---|
+

@@ -1,5 +1,7 @@
 # **3D MODELS**
 
+## **LOADING UNIT**
+
 ### **1.FUNNEL**
 
 ![](https://user-images.githubusercontent.com/46915021/54089223-b6a10880-438c-11e9-9c8d-efea4ac54182.png)
@@ -12,10 +14,7 @@ BACK VIEW
 FRONT VIEW
 ### **2.TUBE**
 
-
-
-
-
+![](https://user-images.githubusercontent.com/46915021/54486402-c8633e00-48ad-11e9-8082-f187aff92c79.png)
 
 # **Flow Chart**
 ![](https://user-images.githubusercontent.com/46915021/54087490-42a93500-4379-11e9-9963-eb72f44a055d.png)
@@ -29,4 +28,15 @@ FRONT VIEW
 |3|Funnel|plastic/fibre|100mm in diameter(upper slot),1.5cm in diameter(bottom slot)|1|-|
 |4|Tube|plastic/fibre|10cm in lenght,1.5cm in diameter|1|-|
 |5|Head screw|-|M3 x 50mm Slot Pan Head Screw DIN 85|20|-|
+
+## **COUNTING AND DISPLAYING UNIT**
+
+# **3D MODELS**
+
+# **Flow Chart**
+
+
+
+
+
 

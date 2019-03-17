@@ -9,9 +9,6 @@
 **FEED WHEEL SIDE**
 ![2019-03-17 (7)](https://user-images.githubusercontent.com/46922909/54494222-ebb5d980-48fd-11e9-92d5-153b1cc48595.png)
 
-**FEED MOUNT BRACKET**
-![2019-03-17 (8)](https://user-images.githubusercontent.com/46922909/54494220-eb1d4300-48fd-11e9-940b-83eae64a0ee5.png)
-
 **TUBE TOP SIDE**
 
 ![2019-03-17 (10)](https://user-images.githubusercontent.com/46922909/54494408-dfcb1700-48ff-11e9-911b-a036aac3c196.png)

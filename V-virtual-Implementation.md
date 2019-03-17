@@ -1,6 +1,5 @@
-**3D MODEL OF THE SUBSYSTEM**
+**3D MODEL OF THE **PROCESSING UNIT**
 
-**PROCESSING UNIT**
 
 FEED WHEEL FRONT SIDE
 ![2019-03-17 (5)](https://user-images.githubusercontent.com/46922909/54494221-ebb5d980-48fd-11e9-8060-4eb3b408dcd8.png)

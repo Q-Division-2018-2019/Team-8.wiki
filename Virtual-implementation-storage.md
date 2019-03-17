@@ -8,6 +8,8 @@ SIDE VIEW
 ![Screenshot (15)](https://user-images.githubusercontent.com/46936247/54492875-46483900-48f0-11e9-9c73-56811cffe97e.png)
 BOTTOM VIEW
 ## FLOW CHART
+![Screenshot (9)](https://user-images.githubusercontent.com/46936247/54492903-8c9d9800-48f0-11e9-9262-99fc2210800a.png)
+
 
 
 

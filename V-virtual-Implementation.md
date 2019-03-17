@@ -26,7 +26,7 @@ FEED WHEEL SIDE
 |-------|-------|----------------------------------------|--------------------------|-----------------|-----------------|
 |1|RGB sensor|    -   | ADJD-S311-CR999 CMOS color sensor|1|-|
 |2|SERVO motor|GWS Robotic Continious rotation servo 360 Degrees|
-|3|ARDIUNO|
+|3|ARDIUNO|-|Arduino Uno R3|-|
 |4|Jumper wires|-|-|20|
-|5|Head Screws|Steel|-|-|
+|5|Head Screws|Steel|Steel|M3 x 50mm Slot Pan Head Screw DIN 85|-|
 |6|Feed Wheel|Fiber/Plastic|-|-|

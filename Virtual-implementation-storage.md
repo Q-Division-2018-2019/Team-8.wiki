@@ -11,7 +11,7 @@ BOTTOM VIEW
 ![Screenshot (9)](https://user-images.githubusercontent.com/46936247/54492903-8c9d9800-48f0-11e9-9262-99fc2210800a.png)
 |SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|
 |-----|---------|---------------------------------------|---------------------------|-----------------|-----------|
-
+|1|GLASS|Paper,plastic,etc.|-|4|-|
 
 
 

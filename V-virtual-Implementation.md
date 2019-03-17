@@ -1,6 +1,6 @@
+**CIRCUIT DIAGRAM**
 
-
-
+https://user-images.githubusercontent.com/46922909/54493984-a42e4e00-48fb-11e9-8589-fb5895a0fecc.PNG
 
 **FLOW CHART**
 

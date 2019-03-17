@@ -1,9 +1,9 @@
 **3D MODEL OF THE SUBSYSTEM**
 
-**FEED WHEEL FRONT**
+**FEED WHEEL FRONT SIDE**
 ![2019-03-17 (5)](https://user-images.githubusercontent.com/46922909/54494221-ebb5d980-48fd-11e9-8060-4eb3b408dcd8.png)
 
-**FEED WHEEL BOTTOM**
+**FEED WHEEL BOTTOM SIDE**
 ![2019-03-17 (6)](https://user-images.githubusercontent.com/46922909/54494219-ea84ac80-48fd-11e9-9891-a113a2550618.png)
 
 **FEED WHEEL SIDE**
@@ -12,8 +12,10 @@
 **FEED MOUNT BRACKET**
 ![2019-03-17 (8)](https://user-images.githubusercontent.com/46922909/54494220-eb1d4300-48fd-11e9-940b-83eae64a0ee5.png)
 
+**TUBE TOP SIDE**
 
 ![2019-03-17 (10)](https://user-images.githubusercontent.com/46922909/54494408-dfcb1700-48ff-11e9-911b-a036aac3c196.png)
+**TUBE FRONT SIDE**
 
 
 ![2019-03-17 (12)](https://user-images.githubusercontent.com/46922909/54494409-dfcb1700-48ff-11e9-9aa7-226deb754088.png)

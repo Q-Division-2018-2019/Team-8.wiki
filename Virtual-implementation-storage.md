@@ -1,4 +1,4 @@
 # 3D models
 ## Storage Unit
 ### 1. Glass
-![](https://github.com/Q-Division-2018-2019/Team-8/issues/url)
+![Screenshot (13)](https://user-images.githubusercontent.com/46936247/54492819-c6ba6a00-48ef-11e9-9bed-224903134284.png)

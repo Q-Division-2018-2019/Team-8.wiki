@@ -39,6 +39,8 @@ FRONT VIEW
 
 ## **Circuit Diagram**
 
+![](https://user-images.githubusercontent.com/46915021/54486483-0c0a7780-48af-11e9-8f41-0982c5dde3e6.png)
+
 # **Bill of Materials(BOM)**
 
 |SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|

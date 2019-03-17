@@ -11,3 +11,6 @@
 ## Circuit Diagram
 
 ![circuit io dispensing](https://user-images.githubusercontent.com/46922756/54493793-02f2c800-48fa-11e9-9c06-408d6b3153e1.PNG)
+
+## Flow Chart
+

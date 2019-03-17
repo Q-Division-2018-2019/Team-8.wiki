@@ -12,3 +12,4 @@ BOTTOM VIEW
 
 |SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|
 |-----|---------|---------------------------------------|---------------------------|-----------------|-------------------|
+|1.|glass|plastic,paper etc|-|4|-|

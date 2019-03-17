@@ -39,6 +39,14 @@ FRONT VIEW
 
 ## **Circuit Diagram**
 
+# **Bill of Materials(BOM)**
+
+|SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|
+|-----|---------|---------------------------------------|---------------------------|-----------------|-----------|
+|1|micro controller|Arduino mega|AT2560|1|-|
+|2|LCD display|-|(16*4)cm|1|-|
+|3|IR sensor|-|-|1|-|
+|4|jumper wires|-|male-female ,female-female wires 15cm|10|-|
 
 
 

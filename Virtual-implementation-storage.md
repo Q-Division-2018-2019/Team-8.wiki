@@ -4,5 +4,7 @@
 ![Screenshot (13)](https://user-images.githubusercontent.com/46936247/54492819-c6ba6a00-48ef-11e9-9bed-224903134284.png)
 TOP VIEW 
 ![Screenshot (14)](https://user-images.githubusercontent.com/46936247/54492858-097c4200-48f0-11e9-8316-e50b78c78c28.png)
+SIDE VIEW
+
 
 

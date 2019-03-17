@@ -20,13 +20,13 @@ FEED WHEEL SIDE
 
 ![2019-03-16 (2)](https://user-images.githubusercontent.com/46922909/54493878-b65bbc80-48fa-11e9-9ed2-8864c01869c7.png)
 
-**4] Bill Of Materials**
+**4] Bill Of Materials (BOM)**
 
 |Sl.no|Part Name|Material with which the part is made of|Description about the parts|Quantity Required|Fabrication Process|
 |-------|-------|----------------------------------------|--------------------------|-----------------|-----------------|
-|1|RGB sensor|    -   | ADJD-S311-CR999 CMOS color sensor|1|-|
-|2|SERVO motor|GWS Robotic Continious rotation servo 360 Degrees|
-|3|ARDIUNO|-|Arduino Uno R3|-|
+|1|RGB sensor|-| ADJD-S311-CR999 CMOS color sensor|1|-|
+|2|SERVO motor|GWS Robotic Continious rotation servo 360 Degrees|1|
+|3|ARDIUNO|-|Arduino Uno R3|1|-|
 |4|Jumper wires|-|-|20|
-|5|Head Screws|Steel|Steel|M3 x 50mm Slot Pan Head Screw DIN 85|-|
-|6|Feed Wheel|Fiber/Plastic|-|-|
+|5|Head Screws|Steel|Steel|M3 x 50mm Slot Pan Head Screw DIN 85|1|-|
+|6|Feed Wheel|Fiber/Plastic|1|-|

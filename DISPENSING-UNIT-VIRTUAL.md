@@ -7,3 +7,7 @@
 ### Upper view
 
 ![top view](https://user-images.githubusercontent.com/46922756/54493653-7562a880-48f8-11e9-8c23-8e31fc6de83c.PNG)
+
+## Circuit Diagram
+
+![circuit io dispensing](https://user-images.githubusercontent.com/46922756/54493793-02f2c800-48fa-11e9-9c06-408d6b3153e1.PNG)

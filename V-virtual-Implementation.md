@@ -9,18 +9,6 @@
 **FEED WHEEL SIDE**
 ![2019-03-17 (7)](https://user-images.githubusercontent.com/46922909/54494222-ebb5d980-48fd-11e9-92d5-153b1cc48595.png)
 
-**TUBE TOP SIDE**
-
-![2019-03-17 (10)](https://user-images.githubusercontent.com/46922909/54494408-dfcb1700-48ff-11e9-911b-a036aac3c196.png)
-**TUBE FRONT SIDE**
-
-
-![2019-03-17 (12)](https://user-images.githubusercontent.com/46922909/54494409-dfcb1700-48ff-11e9-9aa7-226deb754088.png)
-
-
-
-
-
 
 **CIRCUIT DIAGRAM**
 ![sub system](https://user-images.githubusercontent.com/46922909/54494024-f7080580-48fb-11e9-88a8-e1a18a569c12.PNG)
@@ -32,4 +20,9 @@
 
 |Sl.no|Part Name|Material with which the part is made of|Description about the parts|Quantity Required|Fabrication Process|
 |-------|-------|----------------------------------------|--------------------------|-----------------|-----------------|
-|1| RGB sensor|       |GWS Robotic Continious rotation servo 360 Degrees|1| |
+|1|RGB sensor|    -   | ADJD-S311-CR999 CMOS color sensor|1|-|
+|2|SERVO motor|GWS Robotic Continious rotation servo 360 Degrees|
+|3|ARDIUNO|
+|4|Jumper wires|-|-|20|
+|5|Head Screws|Steel|-|-|
+|6|Feed Wheel|Fiber/Plastic|-|-|

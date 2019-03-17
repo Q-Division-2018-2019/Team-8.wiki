@@ -35,6 +35,10 @@ FRONT VIEW
 
 # **Flow Chart**
 
+![](https://user-images.githubusercontent.com/46915021/54486411-d9ac4a80-48ad-11e9-9cf2-31514ee5f37b.png)
+
+## **Circuit Diagram**
+
 
 
 

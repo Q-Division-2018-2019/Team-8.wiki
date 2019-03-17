@@ -1,7 +1,7 @@
 **3D MODEL OF THE **PROCESSING UNIT**
 
-
-FEED WHEEL FRONT SIDE
+**1.FEED WHEEL**
+FRONT SIDE
 ![2019-03-17 (5)](https://user-images.githubusercontent.com/46922909/54494221-ebb5d980-48fd-11e9-8060-4eb3b408dcd8.png)
 
 FEED WHEEL BOTTOM SIDE
@@ -18,6 +18,8 @@ FEED WHEEL SIDE
 **FLOW CHART**
 
 ![2019-03-16 (2)](https://user-images.githubusercontent.com/46922909/54493878-b65bbc80-48fa-11e9-9ed2-8864c01869c7.png)
+
+**Bill Of Materials**
 
 |Sl.no|Part Name|Material with which the part is made of|Description about the parts|Quantity Required|Fabrication Process|
 |-------|-------|----------------------------------------|--------------------------|-----------------|-----------------|

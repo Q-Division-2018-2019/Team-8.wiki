@@ -55,6 +55,12 @@ FRONT VIEW
 |2|LCD display|-|(16*4)cm|1|-|
 |3|IR sensor|-|-|1|-|
 |4|jumper wires|-|male-female ,female-female wires 15cm|10|-|
+|5|RGB sensor|-| ADJD-S311-CR999 CMOS color sensor|1|-|
+|7|SERVO motor|GWS Robotic Continious rotation servo 360 Degrees|1|
+|8|ARDIUNO|-|Arduino Uno R3|1|-|
+|9|Jumper wires|-|-|20|
+|10|Head Screws|Steel|Steel|M3 x 50mm Slot Pan Head Screw DIN 85|1|-|
+|11|Feed Wheel|Fiber/Plastic|1|-|
 
 
 

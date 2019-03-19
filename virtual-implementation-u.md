@@ -53,7 +53,7 @@ FRONT VIEW
 |-----|---------|---------------------------------------|---------------------------|-----------------|-----------|
 |1|micro controller|Arduino mega|AT2560|1|-|
 |2|LCD display|-|(16*4)cm|1|-|
-|3|IR sensor|-|-|1|-|
+|3|IR sensor|-| QRE1113 IR sensor|1|-|
 |4|jumper wires|-|male-male,female-female,male-female wires of 15cm|-|50|
 |5|RGB sensor|-| ADJD-S311-CR999 CMOS color sensor|1|-|
 |7|SERVO motor|GWS Robotic Continious rotation servo 360 Degrees|1|
@@ -62,6 +62,7 @@ FRONT VIEW
 |11|Feed Wheel|Fiber/Plastic|1|-|
 |12|Tube|Acrylic sheet|Long,open at both the ends|1|
 |13|Screw|Metal|-|15|-|
+|14|glass|plastic,paper etc|-|4|-|
 
 
 

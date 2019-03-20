@@ -18,4 +18,4 @@
 
 ## Bill of Materials
 
-![bill of materials](https://user-images.githubusercontent.com/46922756/54494916-20795f00-4905-11e9-98f9-f74e7a883ef8.PNG)
+![bill of materials](https://user-images.githubusercontent.com/46922756/54655687-dcdf4a80-4ae8-11e9-8dc5-3ff3a5dddd36.PNG)

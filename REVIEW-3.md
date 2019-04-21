@@ -40,8 +40,8 @@ The Best concept selected is : Design 1
 |Design No.|Objective|Score given|Justification|
 |-|-|-|-|
 |1|Automatic|+18|The model includes power of/on button,the functions are automatically performed by the setup|   
-||Ease of use|+7|This design doesn't include complicated user actions|
-||speed|+6|Its speed is normal enough to sort the gems|| 
+||Ease of use|+7|This design include complicated user actions|
+||speed|+6|Its speed is not normal enough to sort the gems|| 
 ||cost|-5|As seen in the design,more number of components are used which are expensive.|
 ||portable|+3|since the model seems very compact.The machine can be portable|
 |2|Automatic|+9|It is automatic but working of system is slow|

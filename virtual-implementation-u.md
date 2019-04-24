@@ -64,11 +64,23 @@ FRONT VIEW
 |13|Screw|Metal|-|15|-|
 |14|glass|plastic,paper etc|-|4|-|
 
-
-
-**2] CIRCUIT DIAGRAM**
+**2] Sorting Unit**
+2] CIRCUIT DIAGRAM**
 ![sub system](https://user-images.githubusercontent.com/46922909/54494024-f7080580-48fb-11e9-88a8-e1a18a569c12.PNG)
 
+**3]FLOW CHART**
 
+![2019-03-16 (2)](https://user-images.githubusercontent.com/46922909/54493878-b65bbc80-48fa-11e9-9ed2-8864c01869c7.png)
+
+**4] Bill Of Materials (BOM)**
+
+|Sl.no|Part Name|Material with which the part is made of|Description about the parts|Quantity Required|Fabrication Process|
+|-------|-------|----------------------------------------|--------------------------|-----------------|-----------------|
+|4|RGB sensor|-| ADJD-S311-CR999 CMOS color sensor|1|-|
+|5|SERVO motor|GWS Robotic Continious rotation servo 360 Degrees|1|
+|6|ARDIUNO|-|Arduino Uno R3|1|-|
+|7|Jumper wires|-|-|20|
+|8|Head Screws|Steel|Steel|M3 x 50mm Slot Pan Head Screw DIN 85|1|-|
+|9|Feed Wheel|Fiber/Plastic|1|-|
 
 

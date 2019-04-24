@@ -66,5 +66,9 @@ FRONT VIEW
 
 
 
+**2] CIRCUIT DIAGRAM**
+![sub system](https://user-images.githubusercontent.com/46922909/54494024-f7080580-48fb-11e9-88a8-e1a18a569c12.PNG)
+
+
 
 

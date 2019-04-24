@@ -1,24 +1,14 @@
+**Flowchart of entire system**
+
+![](https://user-images.githubusercontent.com/46915021/52862050-37882e00-315a-11e9-9887-d365e8d79cd8.png)
+
+
 **Circuit**
 
-![Screenshot (25)](https://user-images.githubusercontent.com/46922909/56628626-1f57f200-6668-11e9-9ba4-e90a7c495e3f.png)
+![Screenshot (25)](https://user-images.githubusercontent.com/46922909/56628626-1f57f200-6668-11e9-9ba4-e90a7c495e3f.png
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-*BOM (Bill of materials)*
+**BOM(Bill Of Materials)**
 
 |Sl.no|part Name|Material with which the part is made up of|Description about the parts|Quantity Required|Fabrication process if needed|
 |-|-|-|-|-|-|

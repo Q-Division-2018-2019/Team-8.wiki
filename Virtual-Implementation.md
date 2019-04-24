@@ -74,8 +74,10 @@ FRONT VIEW
 |8|Head Screws|Steel|Steel|M3 x 50mm Slot Pan Head Screw DIN 85|1|-|
 |9|Feed Wheel|Fiber/Plastic|1|-|
 
+**3]Dispensing Unit**
 
-**3]Storage Unit**
+
+**4]Storage Unit**
 ###  Glass
 ![Screenshot (13)](https://user-images.githubusercontent.com/46936247/54492819-c6ba6a00-48ef-11e9-9bed-224903134284.png)
 TOP VIEW 

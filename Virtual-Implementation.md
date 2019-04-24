@@ -75,7 +75,13 @@ FRONT VIEW
 |9|Feed Wheel|Fiber/Plastic|1|-|
 
 **3]Dispensing Unit**
+**Shelf for dispensing**
 
+**Front view**
+![Screenshot (28)](https://user-images.githubusercontent.com/46922909/56629941-0736a180-666d-11e9-84af-5dcf32d1e897.png)
+
+**Side View**
+![Screenshot (29)](https://user-images.githubusercontent.com/46922909/56629944-0867ce80-666d-11e9-8016-58e20c2f980c.png)
 
 **4]Storage Unit**
 ###  Glass

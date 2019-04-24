@@ -29,15 +29,6 @@ FRONT VIEW
 |4|Tube|plastic/fibre|10cm in lenght,1.5cm in diameter|1|-|
 |5|Head screw|-|M3 x 50mm Slot Pan Head Screw DIN 85|20|-|
 
-## **COUNTING AND DISPLAYING UNIT**
-
-# **3D MODELS**
-
-### **LCD Display**
-
-![](https://user-images.githubusercontent.com/46915021/54494008-d8097380-48fb-11e9-9368-1fccd8d5dd2a.png)
-
-![](https://user-images.githubusercontent.com/46915021/54494018-ee173400-48fb-11e9-8df8-de4f2654e195.png)
 
 # **Flow Chart**
 
@@ -52,17 +43,16 @@ FRONT VIEW
 |SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|
 |-----|---------|---------------------------------------|---------------------------|-----------------|-----------|
 |1|micro controller|Arduino mega|AT2560|1|-|
-|2|LCD display|-|(16*4)cm|1|-|
-|3|IR sensor|-| QRE1113 IR sensor|1|-|
-|4|jumper wires|-|male-male,female-female,male-female wires of 15cm|-|50|
-|5|RGB sensor|-| ADJD-S311-CR999 CMOS color sensor|1|-|
-|7|SERVO motor|GWS Robotic Continious rotation servo 360 Degrees|1|
-|8|ARDIUNO|-|Arduino Uno R3|1|-|
-|10|Head Screws|Steel|Steel|M3 x 50mm Slot Pan Head Screw DIN 85|1|-|
-|11|Feed Wheel|Fiber/Plastic|1|-|
-|12|Tube|Acrylic sheet|Long,open at both the ends|1|
-|13|Screw|Metal|-|15|-|
-|14|glass|plastic,paper etc|-|4|-|
+|2|IR sensor|-| QRE1113 IR sensor|1|-|
+|3|jumper wires|-|male-male,female-female,male-female wires of 15cm|-|50|
+|4|RGB sensor|-| ADJD-S311-CR999 CMOS color sensor|1|-|
+|5|SERVO motor|GWS Robotic Continious rotation servo 360 Degrees|1|
+|6|ARDIUNO|-|Arduino Uno R3|1|-|
+|7|Head Screws|Steel|Steel|M3 x 50mm Slot Pan Head Screw DIN 85|1|-|
+|8|Feed Wheel|Fiber/Plastic|1|-|
+|9|Tube|Pvc pipe|Long,open at both the ends|1|
+|10|Screw|Metal|-|15|-|
+|11|glass|plastic|-|3|-|
 
 **2] Sorting Unit**
 

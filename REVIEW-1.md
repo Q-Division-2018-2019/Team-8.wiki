@@ -5,7 +5,7 @@
 ## NEED STATEMENT : SORTING BOT
 |QUESTIONS|ANSWERS|
 |-|-|
-|1.what type of material should be sorted?|To sort marbles of different colors.|
+|1.what type of material should be sorted?|To sort gems of different colors.|
 |2.How much can it cost?|Rs.3000-Rs.5000|
 |3.Should it notify after detection?|Yes,it should notify after detection.|
 |4.How should it notify after detection?|It should notify with a beep sound.|
@@ -15,14 +15,14 @@
 |8.Should it be portable?|Yes.|
 |9.What type of materials do you expect the machine to be made of?|Plastic,acrylic sheet or aluminium.|
 |10.How many colors should it be able to sort?|It should be able to sort 3 colors.|
-|11.How many marbles should it sort in a minute?|It should be able to sort atleast 3 marbles .|
-|12.What is the approximate size of the gem?|The size of each marble should be  1.5cm radius.|
-|13.What is the approximate weight of the marble?|The weight of each gem will be less than 20gm.|
-|14.Should it display the count of marbles after sorting?|Yes it should display the count of gems after sorting.|
-|15.How do you want marbles to be stored after sorting?|It should store gems in a container.|
-|16.Should it sort one type or multiple types of marbles?|It should sort only one type of gems.|
+|11.How many gems should it sort in a minute?|It should be able to sort atleast 3 gems .|
+|12.What is the approximate size of the gem?|The size of each gem should be  1.5cm radius.|
+|13.What is the approximate weight of the gem?|The weight of each gem will be less than 20gm.|
+|14.Should it display the count of gem after sorting?|Yes it should display the count of gems after sorting.|
+|15.How do you want to be gem stored after sorting?|It should store gems in a container.|
+|16.Should it sort one type or multiple types of gems?|It should sort only one type of gems.|
 |17.What should be the carrying capacity of the machine?|It should have a carrying capacity of about 30 gems.|
-|18.whether it should display marble count of each colour?|yes| 
+|18.whether it should display gem count of each colour?|yes| 
 ***
 
 ## Information Obtained through the survey and customer interaction
@@ -75,9 +75,9 @@ Design a machine which can detect different colors automatically in short period
 
 ## 1.4 Establish functions
 1. The prototype must detect 3 different colors.
-1. It should be able to sense proper colour of marble.
-1. It should dispense particular marble in specific container.
+1. It should be able to sense proper colour of gem.
+1. It should dispense particular gem in specific container.
 ***
 
 ### Problem defination version 1.3
-Design a machine which sorts different types of colors.The machine must be automatic.It should be compact and portable.It should be portable and should be fast enough.The bot should weigh between 4kg to 5kg .The machine should cost less than Rs.5000 and it should be able to sort 3 different colors.The machine should notify after the sorting is completed.It should be able to sort multiple marbles at a time and must atleast sort 3 different colors. 
+Design a machine which sorts different types of colors.The machine must be automatic.It should be compact and portable.It should be portable and should be fast enough.The bot should weigh between 4kg to 5kg .The machine should cost less than Rs.5000 and it should be able to sort 3 different colors.The machine should notify after the sorting is completed.It should be able to sort multiple gems at a time and must atleast sort 3 different colors. 

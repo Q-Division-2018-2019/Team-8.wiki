@@ -69,6 +69,7 @@ The Best concept selected is : Design 2
 
 ## Functional tree:
 
+![](https://user-images.githubusercontent.com/46915021/57199000-86927200-6f97-11e9-8a48-752e44a45cf5.png)
 
 |sr.no|Function|Subfunction|
 |-----|--------|-----------|
@@ -81,8 +82,6 @@ The Best concept selected is : Design 2
 
 ### Clustering of the systems:
 
-![](https://user-images.githubusercontent.com/46915021/52900460-ee001780-321b-11e9-84b8-c1a1d2e381f3.png)
-Fig.2
 
 ## **Component hierarchy**
 

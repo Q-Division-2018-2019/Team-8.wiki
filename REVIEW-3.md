@@ -86,7 +86,7 @@ The Best concept selected is : Design 2
 
 ## **Component hierarchy**
 
-
+![](https://user-images.githubusercontent.com/46915021/57199002-9316ca80-6f97-11e9-9303-4490d031848d.png)
 
 ### Subsystems Identified
 

@@ -77,13 +77,8 @@ The Best concept selected is : Design 2
 | |           |2.supply of AC voltage to the system|
 |2|Loading unit|1.Loading the gems to the sorting area|
 |3|Sorting|1.sensing the gems colour|
-| |       |2.Dispensing gems to the respective container|
-| |       |3.Storing the sorted gems|
-|4|counting|1.record the number of gems sorted|
-|5|Displaying|1.Display the number of gems sorted|
-| |          |2.Display the colour of gems sorted|
-| |          |3.Display the process completion|
-
+|4|dispensing|1.dispensing particular gem in specific container|
+|5|storage|1.storing the sorted gem in container|
 
 ### Clustering of the systems:
 

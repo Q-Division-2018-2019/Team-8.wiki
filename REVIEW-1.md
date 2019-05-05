@@ -63,7 +63,7 @@ Design a machine which can detect different colors automatically within a short 
 ***
 
 ## Identify Constraints
-1. Cost of product should be less than Rs.7000.
+1. Cost of product should be less than Rs.5000.
 1. The weight of the product should be 4 kg to 5 kg.
 1. It should sort atleast three different colors.
 1. The dimension of the machine should be under 30cms x 30cm x 50cm. 

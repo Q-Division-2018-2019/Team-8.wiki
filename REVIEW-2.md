@@ -57,12 +57,11 @@ Draw concept 1
 
 Draw concept 2
 
-![explor](https://user-images.githubusercontent.com/46922756/52654986-31efd580-2f19-11e9-9df1-f9ad20ab4ad3.jpg)
-
+![Screenshot (38)](https://user-images.githubusercontent.com/46922909/57197968-f6e6c680-6f8a-11e9-83b6-874cff874f44.png)
 
 |Functions|Means Selected|
 |-|-|
-|Transporting of gems to sorting area|Charger Drop|
+|Transporting of gems to sorting area|pvc pipe|
 |Sorting|RGB Sensor|
 |Store Gems|cups|
 |Indication of Completioon|Beep (sound)|

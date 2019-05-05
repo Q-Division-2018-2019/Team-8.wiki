@@ -12,6 +12,7 @@ Task 2.2:
 |1. Electric Power supply|1.sorting marbles |          
 |2. Multicoloured marbles|2.storing of marbles|
                                             
+![black box](https://user-images.githubusercontent.com/46922756/57198791-bb50fa00-6f94-11e9-9378-31d0063ec6cf.PNG)
 
 
 Task 2.3: List the functions .

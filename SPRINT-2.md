@@ -18,7 +18,7 @@ The two circular discs are connected using  the M3 nuts of 2mm. Then the color s
 **Picture of sub system**
 
 
-(https://user-images.githubusercontent.com/46922909/57199647-14259000-6f9f-11e9-8ca0-c3338eadd9fc.jpeg)
+![WhatsApp Image 2019-05-06 at 01 32 35](https://user-images.githubusercontent.com/46922909/57199945-bb57f680-6fa2-11e9-84cb-a69097d13470.jpeg)
 
 
-!(https://user-images.githubusercontent.com/46922909/57199648-14be2680-6f9f-11e9-81f0-4ed522d40bd7.jpeg)
+![WhatsApp Image 2019-05-06 at 01 31 17](https://user-images.githubusercontent.com/46922909/57199946-bb57f680-6fa2-11e9-97c7-89f496bbb5c2.jpeg)

@@ -33,7 +33,7 @@ PUGH chart:
 |-Score|-|5|6|24|-|
 |Total|-|29|24|-9|-|
 
-The Best concept selected is : Design 1
+The Best concept selected is : Design 2
 
 ## Justification : 
 
@@ -65,8 +65,7 @@ The Best concept selected is : Design 1
 
 ### according to the PUGH chart , design 1 scores the highest and is best among the 4 designs.so,design 1 is selected.
 
-![](https://user-images.githubusercontent.com/46922909/52652782-be4bc980-2f14-11e9-8244-52e17a82d7d2.jpeg)
-Fig.1
+![Screenshot (38)](https://user-images.githubusercontent.com/46922909/57197968-f6e6c680-6f8a-11e9-83b6-874cff874f44.png)
 
 ## Functional tree:
 

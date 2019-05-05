@@ -1,6 +1,10 @@
 **Flowchart of entire system**
 
 
+![flow chart new](https://user-images.githubusercontent.com/46922756/57200007-9f088980-6fa3-11e9-9b6e-8eec9795a124.PNG)
+
+
+![functionaltree](https://user-images.githubusercontent.com/46922756/57200009-a0d24d00-6fa3-11e9-9035-0e480cba85e0.PNG)
 
 
 **Circuit**

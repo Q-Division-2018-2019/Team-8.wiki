@@ -8,5 +8,8 @@ A servo motor of mg995 is used here.Foam board 0f 4mm is cut into the required d
 
 servo motor is attached using screws and the dispensing part is adjusted according to its angle.
 
-**Programme**
+**Program**
+
+![Screenshot (52)](https://user-images.githubusercontent.com/46922909/57199815-5354e080-6fa1-11e9-8911-918a4e1d611e.png)
+
 

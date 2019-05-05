@@ -28,31 +28,17 @@ FRONT VIEW
 |5|Head screw|-|M3 x 50mm Slot Pan Head Screw DIN 85|20|-|
 
 
-# **Flow Chart**
-
-![](https://user-images.githubusercontent.com/46915021/54486411-d9ac4a80-48ad-11e9-9cf2-31514ee5f37b.png)
-
-## **Circuit Diagram**
-
-
-
-# **Bill of Materials(BOM)**
-
-|SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|
-|-----|---------|---------------------------------------|---------------------------|-----------------|-----------|
-|1|micro controller|Arduino mega|AT2560|1|-|
-|2|IR sensor|-| QRE1113 IR sensor|1|-|
-|3|jumper wires|-|male-male,female-female,male-female wires of 15cm|-|50|
-|4|RGB sensor|-| ADJD-S311-CR999 CMOS color sensor|1|-|
-|5|SERVO motor|GWS Robotic Continious rotation servo 360 Degrees|1|
-|6|ARDIUNO|-|Arduino Uno R3|1|-|
-|7|Head Screws|Steel|Steel|M3 x 50mm Slot Pan Head Screw DIN 85|1|-|
-|8|Feed Wheel|Fiber/Plastic|1|-|
-|9|Tube|Pvc pipe|Long,open at both the ends|1|
-|10|Screw|Metal|-|15|-|
-|11|glass|plastic|-|3|-|
-
 **2] Sorting Unit**
+
+![disc 1](https://user-images.githubusercontent.com/46922756/57199818-5a7bee80-6fa1-11e9-9875-1bdd81681555.PNG)
+
+
+![disc 2](https://user-images.githubusercontent.com/46922756/57199819-5cde4880-6fa1-11e9-8f90-c7f71ac3720f.PNG)
+
+
+![base](https://user-images.githubusercontent.com/46922756/57199820-5ea80c00-6fa1-11e9-80a5-716e500ae4ab.PNG)
+
+
 
 2] CIRCUIT DIAGRAM
 

@@ -99,8 +99,22 @@ Fig.2
 
 ## Interactions between SUbsystems
 
-### 1.Sorting unit
-||counting unit|storage unit|
+### 1.loading unit
+||sorting  unit|dispensing unit|
+|-|-|-|
+|Material|1|0|
+|Data|0|0|
+|Energy|0|0|
+|Spatial arrangements|1|0|
+
+Justifications:
+
+loading unit-->sorting unit(material):The materials are traveled from loading part to sorting area.
+
+loading unit-->sorting unit(spatial arrangement): loading and sorting units are spacially arranged so that the gems are loaded into sorting part.
+
+### 2.sorting unit
+||loading unit|dispensing unit|
 |-|-|-|
 |Material|0|1|
 |Data|0|1|
@@ -109,33 +123,21 @@ Fig.2
 
 Justifications:
 
-Sorting unit-->storage unit(material):after sorting  material(gems) are transferred to the storage unit and gems are collected in specific container.
+sorting unit-->dispensing unit(materials): after the sorting of gems they are dispensed by the tube into particular container.
 
-Sorting-->storage unit(Data):after sorting of gems the data is sent to the storage unit to store the specific coloured gems in specified container.
+sorting unit-->dispensing unit(data):sorting of gems sends the data to dispensing area to store the gems in specific container.
 
-Sorting-->storage unit(energy):from sorting unit there is transfer of energy to storage unit in order to rotate the feeding tube to dispense the gems in container.
+sorting unit-->dispensing unit(energy):energy flows from sorting unit to dispensing unit in dispensing the gems.
 
-Sorting-->storage unit(spatial arrangement):sorting and storage unit they are connected to each other so that after sorting of gems they are stored in container. 
+sorting unit-->dispensing unit(spatial arrangement):there is special arrangement between sorting and dispensing unit in order to dispense the gems in specified container.
 
-
-### 2.Counting unit
-||Sorting unit|Storage unit|
+### 3.Dispensing unit
+||loading unit|sorting unit|
 |-|-|-|
 |Material|0|0|
 |Data|0|0|
 |Energy|0|0|
 |Spatial arrangements|0|1|
 
-Justifications-->Storage unit(spatial arrangement):As after the counting of the gems sorted , the gems gets transfered to storage unit there is a link between them.counting unit and storage unit take place simultaneously the are linked.
-
-### 3.Storage unit
-||Sorting unit|Counting unit|
-|-|-|-|
-|Material|0|0|
-|Data|0|1|
-|Energy|0|0|
-|Spatial arrangements|0|0|
-
 Justifications:
-Storage unit-->counting unit(data):after the counting of the individual gems sorted the get transfered to the storage unit.the data is shared between the subsystems.both of the functions take place simultaneously the are linked.
-
+dispensing unit-->sorting unit(spacial arrangement):there exist a spacial arrangement between dispensing and sorting unit  for dispensing of coloured gems into particular container.

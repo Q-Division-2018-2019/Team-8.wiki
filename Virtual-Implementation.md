@@ -63,7 +63,15 @@ FRONT VIEW
 
 ![dispensing](https://user-images.githubusercontent.com/46922756/57199620-dd4f7a00-6f9e-11e9-8a0f-e56534f3058e.PNG)
 
+Circuit diagram
 
+![only servo](https://user-images.githubusercontent.com/46922756/57199861-ca8a7480-6fa1-11e9-8bcd-f59bb53a7be3.PNG)
+
+# **Bill of Materials(BOM)**
+
+|SI.no|Part name|Material with which the part is made of|description about the parts|Quantity required|fabrication process|
+|-----|---------|---------------------------------------|---------------------------|-----------------|-----------|
+|1|dispensing part|high density foam|used to transfer marbels to storage|3 pieces| - |
 **4]Storage Unit**
 ###  Glass
 ![Screenshot (13)](https://user-images.githubusercontent.com/46936247/54492819-c6ba6a00-48ef-11e9-9bed-224903134284.png)

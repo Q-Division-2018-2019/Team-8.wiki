@@ -22,7 +22,7 @@
 |15.How do you want marbles to be stored after sorting?|It should store gems in a container.|
 |16.Should it sort one type or multiple types of marbles?|It should sort only one type of gems.|
 |17.What should be the carrying capacity of the machine?|It should have a carrying capacity of about 30 gems.|
-|18.whether it should display gems count of each colour?|yes| 
+|18.whether it should display marble count of each colour?|yes| 
 ***
 
 ## Information Obtained through the survey and customer interaction
@@ -75,8 +75,8 @@ Design a machine which can detect different colors automatically in short period
 
 ## 1.4 Establish functions
 1. The prototype must detect 3 different colors.
-1. It should be able to notify after the sorting is completed.
-1. It should be able to sort multiple gems at a time.
+1. It should be able to sense proper colour of marble.
+1. It should dispense particular marble in specific container.
 ***
 
 ### Problem defination version 1.3

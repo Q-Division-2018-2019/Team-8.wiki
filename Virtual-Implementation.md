@@ -7,8 +7,6 @@
 ![](https://user-images.githubusercontent.com/46915021/54089223-b6a10880-438c-11e9-9c8d-efea4ac54182.png)
 SIDE VIEW
 
-![](https://user-images.githubusercontent.com/46915021/54089237-ebad5b00-438c-11e9-8022-8ca389472f27.png)
-BACK VIEW
 
 ![](https://user-images.githubusercontent.com/46915021/54089246-0bdd1a00-438d-11e9-8333-d3603639fbdc.png)
 FRONT VIEW
@@ -36,7 +34,7 @@ FRONT VIEW
 
 ## **Circuit Diagram**
 
-![](https://user-images.githubusercontent.com/46915021/54486483-0c0a7780-48af-11e9-8f41-0982c5dde3e6.png)
+
 
 # **Bill of Materials(BOM)**
 
@@ -77,18 +75,13 @@ FRONT VIEW
 **3]Dispensing Unit**
 **Shelf for dispensing**
 
-**Front view**
-![Screenshot (28)](https://user-images.githubusercontent.com/46922909/56629941-0736a180-666d-11e9-84af-5dcf32d1e897.png)
 
-**Side View**
-![Screenshot (29)](https://user-images.githubusercontent.com/46922909/56629944-0867ce80-666d-11e9-8016-58e20c2f980c.png)
 
 **4]Storage Unit**
 ###  Glass
 ![Screenshot (13)](https://user-images.githubusercontent.com/46936247/54492819-c6ba6a00-48ef-11e9-9bed-224903134284.png)
 TOP VIEW 
-![Screenshot (14)](https://user-images.githubusercontent.com/46936247/54492858-097c4200-48f0-11e9-8316-e50b78c78c28.png)
-SIDE VIEW
+
 ![Screenshot (15)](https://user-images.githubusercontent.com/46936247/54492875-46483900-48f0-11e9-9c73-56811cffe97e.png)
 BOTTOM VIEW
 ## FLOW CHART

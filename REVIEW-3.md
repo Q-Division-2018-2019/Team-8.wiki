@@ -24,7 +24,7 @@ PUGH chart:
 
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |-|-|-|-|-|-|
-|Automatic|9|++|++|--|DATUM|
+|Automatic|9|+|++|--|DATUM|
 |Ease of use|7|-|+|+|DATUM|
 |Speed|6|+|-|-|DATUM|
 |Cost|5|++|+|-|DATUM|

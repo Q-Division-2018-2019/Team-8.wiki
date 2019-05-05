@@ -1,6 +1,6 @@
 **Flowchart of entire system**
 
-![](https://user-images.githubusercontent.com/46915021/52862050-37882e00-315a-11e9-9887-d365e8d79cd8.png)
+
 
 
 **Circuit**

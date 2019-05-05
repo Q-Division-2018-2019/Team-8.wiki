@@ -32,14 +32,11 @@ Draw the functional tree
 
 Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions. (You are allowed to use internet to explore means)
 
-  
-
-
-
+![morphological](https://user-images.githubusercontent.com/46922756/57198998-82665480-6f97-11e9-8441-3a00522d9cd9.PNG)
+ 
 Draw concept 1
 
 ![exploration](https://user-images.githubusercontent.com/46922756/52654926-11278000-2f19-11e9-8908-9eeb22f0e415.jpg)
-
 
 |Functions|Means selected|
 |-|-|
@@ -47,8 +44,6 @@ Draw concept 1
 |Sorting|RGB sensor|
 |Store Gems|Cups|
 |Indication of completion|LED Light|
-
-
 
 
 Draw concept 2
@@ -63,9 +58,7 @@ Draw concept 2
 |Indication of Completioon|Beep (sound)|
 
 
-
 Draw concept 3
-
 
 ![whatsapp image 2019-02-13 at 8 29 54 am](https://user-images.githubusercontent.com/46922909/52683823-1b259f00-2f6a-11e9-9f71-a7382fe45a30.jpeg)
 
@@ -76,7 +69,6 @@ Draw concept 3
 |Sorting|Gates|
 |Store gems|Bins|
 |Indication of completion|Mechanical counter|
-
 
 
 Draw concept 4

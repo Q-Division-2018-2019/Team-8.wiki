@@ -5,7 +5,8 @@
 
 **Circuit**
 
-![Screenshot (25)](https://user-images.githubusercontent.com/46922909/56628626-1f57f200-6668-11e9-9ba4-e90a7c495e3f.png)
+![Screenshot (40)](https://user-images.githubusercontent.com/46922909/57197885-f437a180-6f89-11e9-9401-a72616c2a3b4.png)
+
 
 
 **BOM(Bill Of Materials)**

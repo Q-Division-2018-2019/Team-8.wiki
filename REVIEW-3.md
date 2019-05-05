@@ -29,9 +29,9 @@ PUGH chart:
 |Speed|6|+|-|-|DATUM|
 |Cost|5|++|+|-|DATUM|
 |Portable|3|+|++|+|DATUM|
-|+Score|-|34|29|15|-|
-|-Score|-|5|6|24|-|
-|Total|-|29|24|-9|-|
+|+Score|-|28|36|15|-|
+|-Score|-|7|6|24|-|
+|Total|-|21|30|-9|-|
 
 The Best concept selected is : Design 2
 

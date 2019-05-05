@@ -39,16 +39,16 @@ The Best concept selected is : Design 2
 
 |Design No.|Objective|Score given|Justification|
 |-|-|-|-|
-|1|Automatic|+18|The model includes power of/on button,the functions are automatically performed by the setup|   
+|1|Automatic|+9|The model includes power of/on button,the functions are automatically performed by the setup|   
 ||Ease of use|+7|This design include complicated user actions|
 ||speed|+6|Its speed is not normal enough to sort the gems|| 
-||cost|-5|As seen in the design,more number of components are used which are expensive.|
+||cost|+10|As seen in the design,more number of components are used which are expensive.|
 ||portable|+3|since the model seems very compact.The machine can be portable|
-|2|Automatic|+9|It is automatic but working of system is slow|
-||Ease of use|+7|It is not much easy because storage unit is too small|
+|2|Automatic|+18|this design works more automatically |
+||Ease of use|+7|Its usage is much easy because no complicated operation|
 ||speed|-6|Use of high standard motors to increase the speed is not seen|
-||cost|+10|This design includes very less components,hence its not much expensive.|| 
-||portable|+3|Though the machine is shown compact.It is not much comfortable to carry.|
+||cost|+5|This design includes very less components,hence its not much expensive.|| 
+||portable|+6|Though the machine is shown compact.It is  much comfortable to carry.|
 ||
 |3|Automatic|-18|This machine working inlcudes manual work.Hence,the machine may not be as automatic as compared to other machines|
 ||Ease of use|+7|There is less usage of mechanical parts seen.so the working of system is not easy without the mechanical parts.|

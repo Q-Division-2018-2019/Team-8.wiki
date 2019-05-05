@@ -63,7 +63,7 @@ The Best concept selected is : Design 2
 
 ## Selection of design
 
-### according to the PUGH chart , design 1 scores the highest and is best among the 4 designs.so,design 1 is selected.
+### according to the PUGH chart , design 2 scores the highest and is best among the 4 designs.so,design 2 is selected.
 
 ![Screenshot (38)](https://user-images.githubusercontent.com/46922909/57197968-f6e6c680-6f8a-11e9-83b6-874cff874f44.png)
 

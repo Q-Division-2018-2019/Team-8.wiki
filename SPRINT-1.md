@@ -20,3 +20,7 @@ image 1
 image 2
 
 ![WhatsApp Image 2019-05-05 at 23 37 59 (1)](https://user-images.githubusercontent.com/46922909/57198331-11bb3a00-6f8f-11e9-829c-5c704ceee725.jpeg)
+
+### Functionality test
+
+The marbles are dropped one after the another. it passes through the pipe and gets placed on the disc for the next function to be performed .

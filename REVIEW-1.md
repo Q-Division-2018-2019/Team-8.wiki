@@ -13,10 +13,10 @@
 |6.What should be the size of the bot?|It should be compact.|
 |7.What should be the weight of the bot?|Around 5 kg.|
 |8.Should it be portable?|Yes.|
-|9.What type of materials do you expect the machine to be made of?|Plastic,cardboard or aluminium.|
-|10.How many colors should it be able to sort?|It should be able to sort 3 to 5 colors.|
-|11.How many marbles should it sort in a minute?|It should be able to sort atleast 5 gems(chocolate)per minute.|
-|12.What is the approximate size of the gem?|The size of each marble should be less than 1cm radius.|
+|9.What type of materials do you expect the machine to be made of?|Plastic,acrylic sheet or aluminium.|
+|10.How many colors should it be able to sort?|It should be able to sort 3 colors.|
+|11.How many marbles should it sort in a minute?|It should be able to sort atleast 3 marbles .|
+|12.What is the approximate size of the gem?|The size of each marble should be  1.5cm radius.|
 |13.What is the approximate weight of the marble?|The weight of each gem will be less than 20gm.|
 |14.Should it display the count of marbles after sorting?|Yes it should display the count of gems after sorting.|
 |15.How do you want marbles to be stored after sorting?|It should store gems in a container.|

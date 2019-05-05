@@ -55,6 +55,7 @@ FRONT VIEW
 **2] Sorting Unit**
 
 2] CIRCUIT DIAGRAM
+
 ![sub system](https://user-images.githubusercontent.com/46922909/54494024-f7080580-48fb-11e9-88a8-e1a18a569c12.PNG)
 
 **3]FLOW CHART**
@@ -75,6 +76,7 @@ FRONT VIEW
 **3]Dispensing Unit**
 **Shelf for dispensing**
 
+![dispensing](https://user-images.githubusercontent.com/46922756/57199620-dd4f7a00-6f9e-11e9-8a0f-e56534f3058e.PNG)
 
 
 **4]Storage Unit**

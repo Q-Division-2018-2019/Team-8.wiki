@@ -59,7 +59,7 @@ FRONT VIEW
 ![Screenshot (50)](https://user-images.githubusercontent.com/46922909/57199645-138cf980-6f9f-11e9-8158-d7f22b415e37.png)
 
 **3]FLOW CHART**
-
+![Screenshot (48)](https://user-images.githubusercontent.com/46922909/57199646-14259000-6f9f-11e9-9936-e6d7b2b7ce3c.png)
 
 **4] Bill Of Materials (BOM)**
 

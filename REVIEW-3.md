@@ -91,11 +91,11 @@ Fig.2
 
 ### Subsystems Identified
 
-1.Sorting unit 
+1.loading unit 
 
-2.Counting unit
+2.sorting unit
  
-3.Storage unit
+3.dispensing unit
 
 ## Interactions between SUbsystems
 

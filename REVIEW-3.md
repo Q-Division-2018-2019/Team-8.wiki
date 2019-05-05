@@ -97,7 +97,7 @@ Fig.2
  
 3.dispensing unit
 
-## Interactions between SUbsystems
+## Interactions between Subsystems
 
 ### 1.loading unit
 ||sorting  unit|dispensing unit|

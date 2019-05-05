@@ -82,10 +82,11 @@ The Best concept selected is : Design 2
 
 ### Clustering of the systems:
 
+![](https://user-images.githubusercontent.com/46915021/57199010-9f028c80-6f97-11e9-9e2f-8206c9b8c59a.png)
 
 ## **Component hierarchy**
 
-![](https://user-images.githubusercontent.com/46915021/52925063-70402700-3355-11e9-948f-0ee771f54734.png)
+
 
 ### Subsystems Identified
 

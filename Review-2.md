@@ -5,7 +5,7 @@ Task 2.1:
 Design a machine which can detect different colours of gems automatically in short period of time. The device must be compact, portable and store gems. It should be fast enough. it should indicate the completion of task .The expense of the machine should be less than Rs 5000. The bot must weigh around 4kg-5kg. It must be able to sort 3 different colors.
 
 Task 2.2:
-## ** List the inputs, outputs of the system and represent black box model **
+## **List the inputs, outputs of the system and represent black box model**
 
 |Inputs|Outputs|
 |-|-|

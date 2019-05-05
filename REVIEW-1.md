@@ -5,7 +5,7 @@
 ## NEED STATEMENT : SORTING BOT
 |QUESTIONS|ANSWERS|
 |-|-|
-|1.How will the sorting bot be used?|To sort gems(chocolate) of different colors.|
+|1.what type of material should be sorted?|To sort marbles of different colors.|
 |2.How much can it cost?|Rs.5000-Rs.7000|
 |3.Should it notify after detection?|Yes,it should notify after detection.|
 |4.How should it notify after detection?|It should notify with a beep sound.|

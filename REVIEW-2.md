@@ -29,6 +29,9 @@ Draw the functional tree
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
  
 
+![Capture](https://user-images.githubusercontent.com/46922756/57199988-3f11e300-6fa3-11e9-8de3-538afa95e107.PNG)
+
+
 Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions. (You are allowed to use internet to explore means)
 
 ![morphological](https://user-images.githubusercontent.com/46922756/57198998-82665480-6f97-11e9-8441-3a00522d9cd9.PNG)

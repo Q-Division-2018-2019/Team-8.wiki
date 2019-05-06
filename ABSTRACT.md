@@ -13,7 +13,7 @@
 
 ## sorting machine
 
-Sorting machine are used in marble,gems making factories. They are used in some industrial applications.
+Sorting machine are used in marble,gems making factories. They are used in some industrial applications.it is also used in sorting by shape and size in many industries.
 
 ## future scope
 
